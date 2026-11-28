@@ -1,0 +1,3370 @@
+{
+  "domain": "novatechsoft.com",
+  "source_release": "/home/novatechsoft.com/releases/20261109T-services-images",
+  "excluded_directories": [
+    ".cache",
+    ".git",
+    ".next",
+    "node_modules"
+  ],
+  "excluded_files": [],
+  "file_count": 671,
+  "total_bytes": 46489343,
+  "files": [
+    {
+      "path": ".env.example",
+      "size": 1368,
+      "sha256": "147ebd5377e88956e76e38a14686d9e17d347147adb517b02797f3a8492d6f07"
+    },
+    {
+      "path": ".gitignore",
+      "size": 843,
+      "sha256": "08f5d4f40f0cf380fd58e7ccf2af2d5a709598fe94b072f78620afe96b46a214"
+    },
+    {
+      "path": "AGENTS.md",
+      "size": 687,
+      "sha256": "ec1b6e023814ae1a510b02ea62229e5eb035d75e39e3335d5ea7f5ce5654d567"
+    },
+    {
+      "path": "CLAUDE.md",
+      "size": 12,
+      "sha256": "d631d88045f74623d568adfb4783b72e3d1b732330d749bc6c72e6648d4581d3"
+    },
+    {
+      "path": "CONTENT-CHANGES.diff",
+      "size": 13402,
+      "sha256": "6a284722a187ac8924d2e018f8f5cc2b9d5c3d080c1b645e92960332e18965d5"
+    },
+    {
+      "path": "CONTENT-REVIEW.md",
+      "size": 1680,
+      "sha256": "d3fe69402d8cf2121514c9032fa96167e160f172b672084887f178e929a420be"
+    },
+    {
+      "path": "DEPLOYMENT.md",
+      "size": 7715,
+      "sha256": "cf9ad27e321ad0a11bd48a5f5f729ff321ad50a05e0aa71c912d865a732545a8"
+    },
+    {
+      "path": "DEPLOYMENT.txt",
+      "size": 342,
+      "sha256": "5f0b7104496ff8f79bf298acc4886548dec2f3264fc5aaf52b17501256300e29"
+    },
+    {
+      "path": "README.md",
+      "size": 5234,
+      "sha256": "a438a4d7ce382f74c70b8657f5e2b8e7c1de12d69604462c8464f7738e666284"
+    },
+    {
+      "path": "eslint.config.mjs",
+      "size": 331,
+      "sha256": "de488772f9db8174cdfdba10e47917c1ba83759f71b73c71e8a413e20c11f1e8"
+    },
+    {
+      "path": "next-env.d.ts",
+      "size": 288,
+      "sha256": "1862ac4bbbc5192d4bf562161df66ea547ed3e67173100656ab606ae9797db2b"
+    },
+    {
+      "path": "next.config.ts",
+      "size": 5722,
+      "sha256": "7b5f6172054584b24f228df68298cfbc9ce8900fa0e846db8acc26f1972ebdb1"
+    },
+    {
+      "path": "package-lock.json",
+      "size": 242680,
+      "sha256": "04b65990d40367febd9242058bb71bc417e9636df0ed89b655f3d652b900378b"
+    },
+    {
+      "path": "package.json",
+      "size": 894,
+      "sha256": "797c69f8c3fd0bafa17551ddaf359d6767a37bf32a7ba6207ff35bff4a9ef08d"
+    },
+    {
+      "path": "postcss.config.mjs",
+      "size": 101,
+      "sha256": "7b299d3d3b16699ddda397c0b2373b3af4f25f8fc9ccc9b3d9e64ef083bc1c21"
+    },
+    {
+      "path": "restart_server.bat",
+      "size": 209,
+      "sha256": "5e790ad3521459d95282c16db322e3735ea6827d353e8a4e1f31ccc50d1de9e3"
+    },
+    {
+      "path": "restart_server.ps1",
+      "size": 956,
+      "sha256": "908c042d510813e3b02ec99ff1452459b4392131a97fdda17637f8d4874a03bc"
+    },
+    {
+      "path": "start_server.bat",
+      "size": 76,
+      "sha256": "7e70f1286d947d569dad15205589c999f0cf752bf9eb157b09b5d5c60269efcd"
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 700,
+      "sha256": "fbff01604d6cb54694be707f26e7a0eb21a6ef796b888c6a1dab1839fa7c6ccc"
+    },
+    {
+      "path": "websima.txt",
+      "size": 15088,
+      "sha256": "2c78919bf5db6aa4fc47d0f6fcd24f0d7fbd9093a9912bcbae3c5ce68e31342e"
+    },
+    {
+      "path": "app/apple-icon.png",
+      "size": 9184,
+      "sha256": "3a7d8d582282681a576d6e38a250ff7b005d3a910498040da4d99d0b0cf08ca4"
+    },
+    {
+      "path": "app/favicon.ico",
+      "size": 5817,
+      "sha256": "1966e764668d3ac4d1d8237a56a5d83ced7caf6fe13ff9a576993bcad167d4ad"
+    },
+    {
+      "path": "app/globals.css",
+      "size": 22723,
+      "sha256": "87cbd6839891e4d571f096d0626d796706b68b8a71e4fe93b777e6c202e47d32"
+    },
+    {
+      "path": "app/icon.png",
+      "size": 44595,
+      "sha256": "f82ef3269edec95ce248f17a5b2223bdb056034c8fba80cfd7ffee94bb16f37c"
+    },
+    {
+      "path": "app/legacy-base.css",
+      "size": 31044,
+      "sha256": "dc4731eaae627e11c1162134aa04c4dc64e7f5b283d00d39cda5897ae1d02d6c"
+    },
+    {
+      "path": "app/legacy-base.full.css",
+      "size": 143754,
+      "sha256": "b764e3bfd0f1addab6c091ebc92e2183928b90ae336e52fcdfbf0582d5b1bcca"
+    },
+    {
+      "path": "app/manifest.ts",
+      "size": 1052,
+      "sha256": "a29cae5b07aa84b90ee9c6ca552401dd67308b3012c80e74f92253aa7dade4e1"
+    },
+    {
+      "path": "app/robots.ts",
+      "size": 575,
+      "sha256": "e9337652beb26167b9b9897658798d3adf83dec1b03464d81d6c6bf1cbb0bd3d"
+    },
+    {
+      "path": "app/sitemap.ts",
+      "size": 3599,
+      "sha256": "d605feadc6b199f4274123fa05c24f2ed4d5a668256a3086fbfe995edcf7faef"
+    },
+    {
+      "path": "app/(fa)/HomeClient.tsx",
+      "size": 1171,
+      "sha256": "d1c5cba90025c7a439fc3bca7cdadb7b9f8c37008679b3feb14799b2d158a144"
+    },
+    {
+      "path": "app/(fa)/layout.tsx",
+      "size": 260,
+      "sha256": "1a60dcaaafc131376e99e2e8aba8b6f7072d66a32f8bcc1ad5c59ac86b15b77d"
+    },
+    {
+      "path": "app/(fa)/not-found.tsx",
+      "size": 1761,
+      "sha256": "71f2ddac8d92911ef9b6f4a68d1f0b1ff62abacc709c8ce2062416c597239170"
+    },
+    {
+      "path": "app/(fa)/page.tsx",
+      "size": 1473,
+      "sha256": "13a8c2f993811f764044ec738ea4cc3210269f7df9ea81bd9fa72d8879994d36"
+    },
+    {
+      "path": "app/(fa)/about/About.module.css",
+      "size": 16390,
+      "sha256": "6df919234e873c97ae080c98d63e6d1ea17e5fb0156699552bd8336fe8164e03"
+    },
+    {
+      "path": "app/(fa)/about/HeroSlider.tsx",
+      "size": 3344,
+      "sha256": "00ced59eebfc575a382f522621ed4cee749b7c774fe9fed3c35ea138be1c7688"
+    },
+    {
+      "path": "app/(fa)/about/page.tsx",
+      "size": 16882,
+      "sha256": "6ee7780c5b975e316d3e569265a5face0833925e815f26d253ceaa6d67ec0587"
+    },
+    {
+      "path": "app/(fa)/accounting-software/page.tsx",
+      "size": 2496,
+      "sha256": "3d42cf6b539ec2782b2daea70f7dd3671c5ca93b546210a4cfe7ea74bbdef243"
+    },
+    {
+      "path": "app/(fa)/api/contact/route.ts",
+      "size": 5679,
+      "sha256": "d41e877d612d5b72bc6763c5f59344a60283913dbdc2e4bc1f3cecebc3cc55eb"
+    },
+    {
+      "path": "app/(fa)/blog/page.tsx",
+      "size": 4152,
+      "sha256": "ef3d289844863d380d0297949fb717ef9376d551b483ec6fa4fcf584d8d83cd3"
+    },
+    {
+      "path": "app/(fa)/blog/[slug]/page.tsx",
+      "size": 8593,
+      "sha256": "c83096e1d6a84b5c720037b428b22f0e22d9fb2af091e75535e25cd44bfc41c3"
+    },
+    {
+      "path": "app/(fa)/business-systems/page.tsx",
+      "size": 9353,
+      "sha256": "a4589a425d49b16c7d09e4895ffd52a781b4276510caf06e22ed5ff4c073e6d7"
+    },
+    {
+      "path": "app/(fa)/contact/contact.module.css",
+      "size": 17100,
+      "sha256": "02d36d706039f004c4f69a172ba29636ad3b6fa7c76bb280f8faf36a4b643089"
+    },
+    {
+      "path": "app/(fa)/contact/page.tsx",
+      "size": 10480,
+      "sha256": "2221f8517f4e7753c2515d4611790cd875768846878af9d50f697df8288c37f6"
+    },
+    {
+      "path": "app/(fa)/database-solutions/page.tsx",
+      "size": 11475,
+      "sha256": "72a4e2d628cab0f4a0e4b970676193fbcbfcb6dcc029f152ac1927b802bbd81e"
+    },
+    {
+      "path": "app/(fa)/erp/page.tsx",
+      "size": 10925,
+      "sha256": "ddb31943342a519191c4dc6bd2d724af72aa9ae2a88ae24101112b28b551c50e"
+    },
+    {
+      "path": "app/(fa)/graphic-design/page.tsx",
+      "size": 10178,
+      "sha256": "df8bb8fcfb469d3588a905cb3a526f1aea0f601ab6b1f58a255514ddb5d240e3"
+    },
+    {
+      "path": "app/(fa)/herat/page.tsx",
+      "size": 15264,
+      "sha256": "55178795103a9250cb67ce95a17c736368e302f9e21166f372dafe535bf9d100"
+    },
+    {
+      "path": "app/(fa)/oil-and-gas-software/page.tsx",
+      "size": 2132,
+      "sha256": "e7d5a19fe19e6250cd4ea63dbb4055e4de47bd920224182bee9654f4e8fb7687"
+    },
+    {
+      "path": "app/(fa)/oil-and-gas-software/[topic]/page.tsx",
+      "size": 1914,
+      "sha256": "7e3882cd0c349efbe1dca11f635a666455c3091703bbc368090c0610d922722f"
+    },
+    {
+      "path": "app/(fa)/oil-and-gas-software/features/page.tsx",
+      "size": 8735,
+      "sha256": "f9f58402361fb39f573fc28b9385cc75c5ec3d6829975c744b1aed138c8015a7"
+    },
+    {
+      "path": "app/(fa)/portfolio/page.tsx",
+      "size": 3167,
+      "sha256": "7496d5018951eb8e4bbffd63e97bd1f45630934ef771681777b1c2ffa7e5957d"
+    },
+    {
+      "path": "app/(fa)/portfolio/[slug]/page.tsx",
+      "size": 22570,
+      "sha256": "407f4d0bc99a4c46d380c3b3cca915d8394552d608c5cb18369d07f160329d1a"
+    },
+    {
+      "path": "app/(fa)/privacy/page.tsx",
+      "size": 3462,
+      "sha256": "578ecd9a83174cb88fadcacec091a2356462168c17b9a5aeb29507c74fd5be99"
+    },
+    {
+      "path": "app/(fa)/software-solutions/SoftwareSolutionsClient.tsx",
+      "size": 24853,
+      "sha256": "60a1f440ab7e7d43795bdebb84082fdba494ee38aa943741b53e8d8b92ad966f"
+    },
+    {
+      "path": "app/(fa)/software-solutions/SoftwareSolutionsFaq.tsx",
+      "size": 2469,
+      "sha256": "ccd95968f42b8bd301ff74f3e4cfa3f51affbca8b96f6c4a0b06048f92ca9925"
+    },
+    {
+      "path": "app/(fa)/software-solutions/faq-items.ts",
+      "size": 3201,
+      "sha256": "d357ae0362ad7c3572622169e8d560445b248a90e1fc45d9f3a77f9fb737b81d"
+    },
+    {
+      "path": "app/(fa)/software-solutions/page.tsx",
+      "size": 2743,
+      "sha256": "fe4ff4c0e7d834f2a3a7f266c8e60a83c959354a102209e45d8e39649d6d3417"
+    },
+    {
+      "path": "app/(fa)/web-design/page.tsx",
+      "size": 4884,
+      "sha256": "f83ed4c353e0ac7a00906351fcf94da2bb27cefb006be8fb66dc3b6d51a24cd6"
+    },
+    {
+      "path": "app/en/layout.tsx",
+      "size": 271,
+      "sha256": "367209ddad185734077f5be22f2c7f4705023b600210c5a0d1b9cb5076376c8d"
+    },
+    {
+      "path": "app/en/oil-and-gas-erp-afghanistan/page.tsx",
+      "size": 9317,
+      "sha256": "674260195158724d77acd87f9f594a6f1e6efc8e2823ae44244f4008ec4934fe"
+    },
+    {
+      "path": "app/llms.txt/route.ts",
+      "size": 3007,
+      "sha256": "663a46b05950b43a9e7ede8c26397a9b0ae0b92d0f39a66f82fdb0ce1df11b21"
+    },
+    {
+      "path": "app/ps/layout.tsx",
+      "size": 271,
+      "sha256": "4c4ed2519edfce840ab8b42024734317c1fa1b2021337daa88ca00cbfdf2ad6b"
+    },
+    {
+      "path": "app/ps/oil-and-gas-erp-afghanistan/page.tsx",
+      "size": 14751,
+      "sha256": "d9c2880f48be07780e59a0a0b54aac1a60663f27cf33ef3328ca0a5bbc573d03"
+    },
+    {
+      "path": "components/BackToTop.tsx",
+      "size": 594,
+      "sha256": "341ff6fa4f9e5cd8dd3a814326e75617223730062588fb86284dde80bd0c69c3"
+    },
+    {
+      "path": "components/BannerScroll.module.css",
+      "size": 5707,
+      "sha256": "219d8bc871337d61a3ed3c19546036d312b8d7f1b0bde2f49b114977bf909642"
+    },
+    {
+      "path": "components/BannerScroll.tsx",
+      "size": 9831,
+      "sha256": "c3b4ac5620133bae1378f798112781da8b0bf82e6a89550593d685d73a23ed53"
+    },
+    {
+      "path": "components/Blog.module.css",
+      "size": 9968,
+      "sha256": "9e1f0cb6230d993434355a353c3c0a6666cae7cd768db5578c03d2d725d7396b"
+    },
+    {
+      "path": "components/Breadcrumbs.tsx",
+      "size": 609,
+      "sha256": "533cdd6e38aacb0219a1e860ad58e5c67469e56b8ed37a69ae2fa66114b739eb"
+    },
+    {
+      "path": "components/ClientLogosSlider.module.css",
+      "size": 4887,
+      "sha256": "70ca342c08fdf55e3d93200d1935cd3c7795f7211e274e0a7facddadf7c99b39"
+    },
+    {
+      "path": "components/ClientLogosSlider.tsx",
+      "size": 4895,
+      "sha256": "7413b3c48456ca3066d9a51f67e830dc7d1603a0df17f56d6be52b59c9e5a369"
+    },
+    {
+      "path": "components/ContactReferenceForm.tsx",
+      "size": 2188,
+      "sha256": "e116e7b38fad75acc33fe6f2682eecaf98f62821e1f92a5950f0ffcb9b52a731"
+    },
+    {
+      "path": "components/ContactReferenceMap.tsx",
+      "size": 884,
+      "sha256": "ba2581190d4a04694d3899d3f77803d8a7603c9ed8914fdeb15e06f674f4673b"
+    },
+    {
+      "path": "components/Footer.module.css",
+      "size": 7287,
+      "sha256": "de77440466835f46433e1c1d399ac318d152ef03ec7a615f59ba11906b33c6b6"
+    },
+    {
+      "path": "components/Footer.tsx",
+      "size": 6736,
+      "sha256": "68fb413cab4ef77deddb410112b672c73967a4098dafbcff707a87e8f18b37ed"
+    },
+    {
+      "path": "components/FooterBanners.tsx",
+      "size": 646,
+      "sha256": "bd5f1a7fc7595c03d54bec7525eea75467be3589f9449e60fa9d6d82247f4609"
+    },
+    {
+      "path": "components/FooterMenu.tsx",
+      "size": 4712,
+      "sha256": "acf241c63abb6e9414a18936b6c030e43bcf0df84638a132089191f9811e3a16"
+    },
+    {
+      "path": "components/FooterWave.tsx",
+      "size": 5697,
+      "sha256": "cf7aa73ed293fc0f0d4adeef0d3815a0fb37f1fbcd158a85d1f8ebc1d3154244"
+    },
+    {
+      "path": "components/Header.module.css",
+      "size": 15245,
+      "sha256": "c46e2fd75b628a22bf5eb6b789682dc6bd72e4d6c899fad40295903a0ec8a733"
+    },
+    {
+      "path": "components/Header.tsx",
+      "size": 18420,
+      "sha256": "cafe5073b1509de456faff5f3871a761f702d6b67b802e6bbae8801020091d96"
+    },
+    {
+      "path": "components/HeroWave.tsx",
+      "size": 5507,
+      "sha256": "1120251ab4d4741bd3fcfaf61ad22ed26da89eca240572cf7a3c1a32d030c8da"
+    },
+    {
+      "path": "components/HomeAbout.module.css",
+      "size": 4137,
+      "sha256": "bb1bfe60422d01639f2a50ea4d0cb75707f44ef9a360c77f488bd0d17b2195a9"
+    },
+    {
+      "path": "components/HomeAbout.tsx",
+      "size": 3612,
+      "sha256": "5aa5da8a73427317ef1c8f424d4c4154cb64fca53eed44448eeef08355d8b618"
+    },
+    {
+      "path": "components/HomeExpertise.module.css",
+      "size": 2933,
+      "sha256": "ed4e38d989be39d2843fa5e59f7cd2d7c72935e6b9be5faf4aadc928e1da3da7"
+    },
+    {
+      "path": "components/HomeExpertise.tsx",
+      "size": 3177,
+      "sha256": "b74696805aa267dbd7fc5ace536daf4e5f215ab8a71d8095354255a58373719a"
+    },
+    {
+      "path": "components/HomeHero.module.css",
+      "size": 2712,
+      "sha256": "d42dde59a9518addeeae576abfccaffe6d2cfaaf410d4653eb9378da62c45173"
+    },
+    {
+      "path": "components/HomeHero.tsx",
+      "size": 1181,
+      "sha256": "155cb0dc937cf34e51f4fd88aea64529ded2ba68b198061fa96fc07f9593ce4e"
+    },
+    {
+      "path": "components/HomePortfolioShowcase.module.css",
+      "size": 3857,
+      "sha256": "19f37bae2c1e07fcb467f99766399c722a5e42711b73df6188641f9c63c1f710"
+    },
+    {
+      "path": "components/HomePortfolioShowcase.tsx",
+      "size": 4070,
+      "sha256": "5beb3fcbd2f0ca33ff3cbb26ae4462bd20508963b3412b22aec80bfdec534df8"
+    },
+    {
+      "path": "components/HomeProducts.module.css",
+      "size": 4382,
+      "sha256": "1dd5f074245bd4841f4ccaf97a8983a91938895c614f29de1aed0c3ccbec1e0a"
+    },
+    {
+      "path": "components/HomeProducts.tsx",
+      "size": 4407,
+      "sha256": "6b58559dce45450e82e410b0b3088118d1c2914c9e81622c284583e5108b472b"
+    },
+    {
+      "path": "components/HomeServicesScroll.module.css",
+      "size": 4628,
+      "sha256": "2aeccb8f9fee5aa915e81144521d3aad97736a9747be6dc30a6ea07e9096465d"
+    },
+    {
+      "path": "components/HomeServicesScroll.tsx",
+      "size": 7441,
+      "sha256": "d015ef2b454f83b0241989bb917891e79613dee0a47d8cb5ba34b13ab232a0f4"
+    },
+    {
+      "path": "components/HomeTeamScroll.module.css",
+      "size": 4097,
+      "sha256": "5b876e0775a86ba59a69f851d102ab2dc85027c1e00385e795f92c308379786d"
+    },
+    {
+      "path": "components/HomeTeamScroll.tsx",
+      "size": 9991,
+      "sha256": "65d830569bf6a565b2a1bb05f89c284dadf736864148f58ef9bdcb813a812c01"
+    },
+    {
+      "path": "components/IntentLink.tsx",
+      "size": 1210,
+      "sha256": "33a3a280915def1795a6244ce11bfc27bd1df9d5163c836fb0e98e016c530daa"
+    },
+    {
+      "path": "components/JsonLd.tsx",
+      "size": 427,
+      "sha256": "37d7d79ddf8c1f22aa0cd838aa4fbffacdd5478644a34116592313b30c22350d"
+    },
+    {
+      "path": "components/LazyVideo.module.css",
+      "size": 975,
+      "sha256": "93aff541b4a990f60bb41df757f4c033854dcba028e168e7bdea26f933b5a147"
+    },
+    {
+      "path": "components/LazyVideo.tsx",
+      "size": 5617,
+      "sha256": "f5be64f1e2f311be1a708ce3feecbfc3575c994973a1b30114b4930b5114ccf0"
+    },
+    {
+      "path": "components/LeadForm.tsx",
+      "size": 7681,
+      "sha256": "343866cb7ac8ff482b56429a097d7fd5890ee1e7473221aa6dfb2946366d70ab"
+    },
+    {
+      "path": "components/LogoRibbon.tsx",
+      "size": 6732,
+      "sha256": "646793da90190903358624e3edfad54ca7f861599245b9b8cbad06d06f5f6669"
+    },
+    {
+      "path": "components/MapEmbed.tsx",
+      "size": 3299,
+      "sha256": "c533febbe52fc2e1568f2967ffeed1175610e53230e311a40551d0c53428971a"
+    },
+    {
+      "path": "components/MashalContext.tsx",
+      "size": 1678,
+      "sha256": "6e71263713f32b3d4993fc2517ccbce1d923895cf17772b3d46e3c92020f3a57"
+    },
+    {
+      "path": "components/MashalIntentPage.tsx",
+      "size": 9149,
+      "sha256": "75f3d76ffb5e213ce85e1838bd94419e01e83f0f507571dd2e5e67af8323eb76"
+    },
+    {
+      "path": "components/MashalProductPage.module.css",
+      "size": 8405,
+      "sha256": "cd853a0e6068638f33d868eb5a00bc18ddc7c81ec22beaac50dc1f82e87c8f16"
+    },
+    {
+      "path": "components/MashalProductPage.tsx",
+      "size": 14039,
+      "sha256": "c7223900ac3c7b6523952807de59d9daf6f6799f63a8edd76a3995130f92382d"
+    },
+    {
+      "path": "components/OrbitingLogos.tsx",
+      "size": 4159,
+      "sha256": "2a9cca3b8338edfdf18768b26735a8e0687fc4cda1b4ff3a4aae355d54ef541d"
+    },
+    {
+      "path": "components/PortfolioPreviewModal.tsx",
+      "size": 11330,
+      "sha256": "34e11509e4f064a45288afc4a24160ad496cf032cc6a0ea52c9fc1c52fa5518c"
+    },
+    {
+      "path": "components/RelatedLinks.module.css",
+      "size": 6664,
+      "sha256": "e847f0364807fa5eb6c8365f9905305e630f7db66d582b1abc2ec3d10fe24836"
+    },
+    {
+      "path": "components/RelatedLinks.tsx",
+      "size": 4835,
+      "sha256": "fcdc2a389a450226f35ad98a0c82aa7d81a29cf68b760ddd7673a377acb511ec"
+    },
+    {
+      "path": "components/ServiceFaq.module.css",
+      "size": 2173,
+      "sha256": "b2b52065900da8605ff14afe22d36d724ebfe960a1c90eaed7992178d9c12460"
+    },
+    {
+      "path": "components/ServiceFaq.tsx",
+      "size": 861,
+      "sha256": "bf29690a2fd771d0a0d85c29ab9332b7eb19adaa8819ec7685c33eec0b15a12d"
+    },
+    {
+      "path": "components/ServicePageShell.module.css",
+      "size": 8497,
+      "sha256": "d7ba6b834552d863ba87e6875981981309d1d61802c909a03505d84fd8d609b5"
+    },
+    {
+      "path": "components/ServicePageShell.tsx",
+      "size": 5802,
+      "sha256": "26357314fff94ba9e169154de85e974ec64b50edadcbe11357d3fffa0d54fdcf"
+    },
+    {
+      "path": "components/SiteBreadcrumbBar.module.css",
+      "size": 2355,
+      "sha256": "e1552f3d97c4c884cc718c6364d4012c9c116d2cc2064ddb9173b1b71b635b6e"
+    },
+    {
+      "path": "components/SiteBreadcrumbBar.tsx",
+      "size": 2521,
+      "sha256": "17f063f0842558a7d6806cba32f79fe6159997dfb4ad2f3d9ab3baad2aff8dd1"
+    },
+    {
+      "path": "components/SiteDocument.tsx",
+      "size": 5521,
+      "sha256": "ecc29fbfed79ec5c23cf5fba6ea02717c360acc1e74119c9089803b9d8191742"
+    },
+    {
+      "path": "components/SitePage.module.css",
+      "size": 8950,
+      "sha256": "a648d4e83a4dd20bae17304afae558b24e07169fd2a3d6e321deba054149caf2"
+    },
+    {
+      "path": "components/ViewportMotion.tsx",
+      "size": 1078,
+      "sha256": "bf7a2a3208e24c87815970d6b0b2ab9cc28c6ddf723cdd4f7cd674de9450822f"
+    },
+    {
+      "path": "components/WebDesignPricingTabs.tsx",
+      "size": 11263,
+      "sha256": "3f66258fa10192acc7b050c8ace01feec8fb31e16c0ed9579772a7822a99773f"
+    },
+    {
+      "path": "components/WorkProcess.module.css",
+      "size": 2365,
+      "sha256": "0a9d0478c927a602f8b3a83018862fec34d92cb88e48921e2755ed15bd1e361d"
+    },
+    {
+      "path": "components/WorkProcess.tsx",
+      "size": 1634,
+      "sha256": "5a2eed61838fe04d0b952740e17ca58df72be701125e92a28395ae681a298883"
+    },
+    {
+      "path": "components/mashal/AfghanistanMap.tsx",
+      "size": 3097,
+      "sha256": "4da6cfcb279baf6ad7ed154fbf193353cf539f7383688814cd2f49931771524f"
+    },
+    {
+      "path": "components/mashal/MashalArcCarousel.tsx",
+      "size": 4748,
+      "sha256": "1573ddb0ba31b1c52f87fdc6b069d75ad63295ce424a1bdd4d23b8fa70b04d72"
+    },
+    {
+      "path": "components/mashal/MashalDetails.tsx",
+      "size": 387,
+      "sha256": "a7912f24c192ea45915e92149a4d22c0175b37ca8c0ba5e2aaf82e63b53d82a4"
+    },
+    {
+      "path": "components/mashal/MashalFeatureCatalog.module.css",
+      "size": 3988,
+      "sha256": "30b5e513c033cf4f090bfb85ea3dc243f2c3bf411d1511b8d04142e992e42d30"
+    },
+    {
+      "path": "components/mashal/MashalFeatureExplorer.tsx",
+      "size": 3601,
+      "sha256": "15a19a82aa212c1d7a61424106c8bd19d2cf98308593d4ee1420b86bde217e08"
+    },
+    {
+      "path": "components/mashal/MashalFlow.tsx",
+      "size": 1020,
+      "sha256": "9bbccf2600eba9fc3334f41c512e0ec86de23cff4fb1228d562dea85b14553c5"
+    },
+    {
+      "path": "components/mashal/MashalImage.module.css",
+      "size": 2542,
+      "sha256": "88519ad908ea1dc8780f115a6cf91d5a3a936bbf4bc9939efde0eb5a0783a90f"
+    },
+    {
+      "path": "components/mashal/MashalImage.tsx",
+      "size": 3921,
+      "sha256": "2c6c29d1480b114a89119291ca7aa210cca2b6bed34992d46383eb5c547ef0cb"
+    },
+    {
+      "path": "components/mashal/MashalLanding.module.css",
+      "size": 20133,
+      "sha256": "4e382856af32d3910b8bb41277e3452a9ed5cee11b1addb8ecc4bdb11067d65d"
+    },
+    {
+      "path": "components/mashal/MashalModuleCard.module.css",
+      "size": 978,
+      "sha256": "6278ec64bd01f95da4a5cb5e9f02552bfede4fc4e54e0d5ab29bc57221e3c52c"
+    },
+    {
+      "path": "components/mashal/MashalModuleCard.tsx",
+      "size": 1078,
+      "sha256": "0b9f3368e0586c9aa8087045e19d63f30eec7b6fd29e57a5451c80a9be1b86e2"
+    },
+    {
+      "path": "components/mashal/MashalMotion.tsx",
+      "size": 1582,
+      "sha256": "5a1102bd92f374ba004d8d6b31e746c2b93716029184cb325bce96cc16d0affd"
+    },
+    {
+      "path": "components/mashal/MashalScreenTabs.tsx",
+      "size": 3032,
+      "sha256": "8664e89e4d9590c3ddc52f3dc90952985346f0e7e196fd429b1f419a5c0745e6"
+    },
+    {
+      "path": "components/motion-showcase/MotionCard.tsx",
+      "size": 2187,
+      "sha256": "c9a91650db8fd80a1f3856c2f5390bab2c71e84e43853ed586de443571b04771"
+    },
+    {
+      "path": "components/motion-showcase/MotionShowcase.tsx",
+      "size": 17791,
+      "sha256": "950977d17808c2b1307d2c7090c77ab489dc5fc27e28df518f073fdd00a457b4"
+    },
+    {
+      "path": "components/motion-showcase/MotionShowcaseSection.tsx",
+      "size": 428,
+      "sha256": "a1a14cb01b5d55759ec4d7a986e73cc46381ce2f3d64beccc3fb2860d73c6b8f"
+    },
+    {
+      "path": "components/motion-showcase/config.ts",
+      "size": 2797,
+      "sha256": "f7d041316d22b78360c31f00481caa5e3db022cb3b5ba29053640f21a5a57530"
+    },
+    {
+      "path": "components/motion-showcase/data.ts",
+      "size": 3784,
+      "sha256": "65a8c5ba7669a28a0c8df1fbd28465141a8b340645a6615acab8634e0ffc0527"
+    },
+    {
+      "path": "components/motion-showcase/motion-showcase.module.css",
+      "size": 9255,
+      "sha256": "592b7473e30f144a72c870aae5e067da678020e9f8a2772b6c6b6503956313dd"
+    },
+    {
+      "path": "components/portfolio/Detail.module.css",
+      "size": 28398,
+      "sha256": "50a69ef858597d28f218961225587eb1df15aa76f760a9f721c632ccfcc4b06e"
+    },
+    {
+      "path": "components/portfolio/DetailShowcase.tsx",
+      "size": 3119,
+      "sha256": "0989a1aba28dbce07d67f8a1006ccb5ae73df40bf4bfe66fcd19d406933fd730"
+    },
+    {
+      "path": "components/portfolio/FullSizeImage.tsx",
+      "size": 1670,
+      "sha256": "0b8ba532d5f9cde5a9cd1ba382184b9c86716f20d80f028d9717191a9d226f9d"
+    },
+    {
+      "path": "components/portfolio/InlineImageCard.tsx",
+      "size": 1250,
+      "sha256": "69f9b70176d1ebbbd68efc42adaffb5a2098a1b2b045db4716737935b5acea1d"
+    },
+    {
+      "path": "components/portfolio/MoreProjects.tsx",
+      "size": 3273,
+      "sha256": "b2246186638b6ec962c1e9a277848a0939709551b1b4ae56f1094d2c6fff7914"
+    },
+    {
+      "path": "components/portfolio/Portfolio.module.css",
+      "size": 22663,
+      "sha256": "41cbb573c097b9acf882d19226f65767f62203b8a85e4e9e04e84bdc2b7c9df0"
+    },
+    {
+      "path": "components/portfolio/PortfolioBoard.tsx",
+      "size": 13861,
+      "sha256": "cd5f416c541e5a23a6971a5278324a6cafc24a608a6b8efea19e6fa913180249"
+    },
+    {
+      "path": "components/portfolio/PortfolioClosing.tsx",
+      "size": 4727,
+      "sha256": "e4b3d310399faa1f2ca05a5c026b782b7e2c0d1cb498e59eacf49fb22df1d34d"
+    },
+    {
+      "path": "components/portfolio/PortfolioIntro.tsx",
+      "size": 2587,
+      "sha256": "1433696ac28352f99c0e717b28900911c91197b1686d501eb8364add99e81fd6"
+    },
+    {
+      "path": "components/portfolio/TabShape.tsx",
+      "size": 1696,
+      "sha256": "919fcb243729e991e540330446fdfb3a4480896880ddc21529242b87d1fe6302"
+    },
+    {
+      "path": "components/product/MashalReferencePage.tsx",
+      "size": 2769,
+      "sha256": "caf900b03237e0bf9b57c22558662aa44be33ed4bb662de8e0919800776e2cf9"
+    },
+    {
+      "path": "components/product/ProductBenefitsArc.tsx",
+      "size": 4895,
+      "sha256": "385e1661da983fabbc4b9d16e2517a09b4fca94b185c1f8695a869b10d42cf92"
+    },
+    {
+      "path": "components/product/ProductDemoSection.tsx",
+      "size": 7886,
+      "sha256": "0e863ef99174143ab1bb10ca8d6f2158d1fd1eb1bc2356891fe266ed720bf56a"
+    },
+    {
+      "path": "components/product/ProductExperience.module.css",
+      "size": 10933,
+      "sha256": "cfda41f70665a4c8aa61c613314985423306edd4a13a15aba536147e0be76371"
+    },
+    {
+      "path": "components/product/ProductFeatureTabs.tsx",
+      "size": 3497,
+      "sha256": "5a8966eb657f594f6a29348f75ece644d86596516085e8f4f33ca1151d0a2040"
+    },
+    {
+      "path": "components/product/ProductIcon.tsx",
+      "size": 934,
+      "sha256": "c6a6cf2e8029cac67ee5144ff9957b119d913018f7f347a8a5b8196204421289"
+    },
+    {
+      "path": "components/product/ProductShowcase.tsx",
+      "size": 504,
+      "sha256": "c4d4a0839e1cad45339f0df94032c95fed7395ba37e48ac82b476accb6fb42bc"
+    },
+    {
+      "path": "components/product/SoftwareProductPage.module.css",
+      "size": 12774,
+      "sha256": "81210cdbe943685c8aeed000211f38db8e26ed7abab16af4219b899ce8e3b170"
+    },
+    {
+      "path": "components/product/SoftwareProductPage.tsx",
+      "size": 6852,
+      "sha256": "ad50a0201275e9a57f32028cafd01e058e02ade2fce20fb4bb47aeec23ee7b0f"
+    },
+    {
+      "path": "components/web-design/CorporateDesign.module.css",
+      "size": 14555,
+      "sha256": "9310768a98b562b1b8b1cb7732aec3b4de59410606e0c4ba749c40694b525293"
+    },
+    {
+      "path": "components/web-design/CorporateDesign.tsx",
+      "size": 11865,
+      "sha256": "e58956777130c8beec8456d5d6450aadf1e523edc2f2c3bb3626312e20b0d2f6"
+    },
+    {
+      "path": "components/web-design/WebDesignHero.tsx",
+      "size": 4363,
+      "sha256": "2303281b115357ce6b9b80708e7e2698c8fc3319f58bdaf3872a1b509de6ace4"
+    },
+    {
+      "path": "docs/MASHAL-KEYWORD-MAP.md",
+      "size": 2873,
+      "sha256": "82600da816916767682aeee55c8ff3b421072ff3d680e426a650e4447764abe8"
+    },
+    {
+      "path": "docs/MASHAL-PHASE2-EVIDENCE.md",
+      "size": 2959,
+      "sha256": "607d4317ced9414d756c3f0f7da86122a53ed8d310eb048ba891ae10469525a8"
+    },
+    {
+      "path": "docs/MASHAL-PHASE2-SEO-RESEARCH.md",
+      "size": 7153,
+      "sha256": "536b50f898e68c7f229707939c23a4eba39d16364b8387dc49641988ddea959d"
+    },
+    {
+      "path": "docs/MASHAL-SCREENSHOTS.md",
+      "size": 2925,
+      "sha256": "a98fd89e3279d969d6df47d114c883cdc3b1d0f15b1b46eb4b99240cde0fb7b0"
+    },
+    {
+      "path": "docs/interaction-performance-20261022.json",
+      "size": 35752,
+      "sha256": "0c3097ad49c768ad3397de4f846fcee473b3a2d0c01bdeb7d3c3590fd4906b03"
+    },
+    {
+      "path": "docs/interaction-performance-20261022.md",
+      "size": 3122,
+      "sha256": "dd8a8dbb32ba1fc46697b076fadefe2a35383d9cf80da21ffab01d2aedab32ac"
+    },
+    {
+      "path": "docs/phase2-cache-redirect-runbook.md",
+      "size": 10146,
+      "sha256": "c4d3d993959263ba276a511fc284154aab3a7c100fdb6d5019155391109e23ed"
+    },
+    {
+      "path": "docs/phase3-content-keyword-map.md",
+      "size": 11263,
+      "sha256": "f8d7a5f221490e75ddd0c87c9189f06f2cc987d06d88a79c745a77fddc573f2a"
+    },
+    {
+      "path": "docs/phase3-release-readiness.md",
+      "size": 32370,
+      "sha256": "c714c0bb1e4676d29f6cdfce5be1202a1328a34d1a0c1350220a870154fccac0"
+    },
+    {
+      "path": "docs/phase3-seo-geo-report.md",
+      "size": 32354,
+      "sha256": "2baf55e6a9bd90e275d898a81194298cee397f4f9b296ea8ceb65c889b165299"
+    },
+    {
+      "path": "docs/websima-home-reference.md",
+      "size": 630,
+      "sha256": "be370dd7cecbe5c3f201e6297e18e06c2cc972f0d57096c0cbbdc7ee0baeea14"
+    },
+    {
+      "path": "docs/design/baran-reference/DESIGN.md",
+      "size": 19053,
+      "sha256": "1ed56bc2d0d5ecbe605eb0d44cd2fc1d95caef9e021deab43c699d343db53e51"
+    },
+    {
+      "path": "docs/design/baran-reference/MAP-SOURCE.md",
+      "size": 1592,
+      "sha256": "ba0d002c5a89ab4af9b17070860b31ca8c8474c94b51d202ddd78f650a99e18c"
+    },
+    {
+      "path": "docs/design/baran-reference/REFINEMENT.md",
+      "size": 3749,
+      "sha256": "6a04fb48916e661ba325c75e337386e1137409cd25aca61e8703a91fca94b7ca"
+    },
+    {
+      "path": "docs/design/baran-reference/asset-sources.json",
+      "size": 1486,
+      "sha256": "a3014f38cd193e866608a9aea73f832debec71e96f6773d630578af744708496"
+    },
+    {
+      "path": "docs/design/baran-reference/captures/dashboard-click.png",
+      "size": 93410,
+      "sha256": "3b0c81c5d623ac2a50fbefd2c9556c3fa66fcfdac15dba4701e5392c3d40b8ca"
+    },
+    {
+      "path": "docs/design/baran-reference/captures/dashboard-state-0.png",
+      "size": 78340,
+      "sha256": "c7c74e747c856b7931c9dbd3a668c992872702e9ebc5b966f2fb5096f307594c"
+    },
+    {
+      "path": "docs/design/baran-reference/captures/dashboard-state-2.png",
+      "size": 88499,
+      "sha256": "18154f943b0f67e30e7678f59642f6caf815357dabf396f3104d4c748e466ffb"
+    },
+    {
+      "path": "docs/design/baran-reference/captures/dashboard-state-8.png",
+      "size": 87138,
+      "sha256": "4e7801d3b772b2adf2b4bef45c65c110863dad56e3685a488ef0a8dafb243bf5"
+    },
+    {
+      "path": "docs/design/baran-reference/captures/desktop-full.png",
+      "size": 1671869,
+      "sha256": "593815af54ca3ca6b6ffe176eed290a6dbc37cded3252e07771fe1ed9285fe26"
+    },
+    {
+      "path": "docs/design/baran-reference/captures/desktop-hero.png",
+      "size": 608017,
+      "sha256": "4793cce453ce10bb33a0f4c4705a620f1aa63c33ac292d422b00f2bd85447afc"
+    },
+    {
+      "path": "docs/design/baran-reference/captures/desktop-section-1.png",
+      "size": 279995,
+      "sha256": "8c0eb8b7a7ac698e39e7643910d0eb92b448f5af374bd2bd1a16752b29ca8e8b"
+    },
+    {
+      "path": "docs/design/baran-reference/captures/desktop-section-2.png",
+      "size": 82900,
+      "sha256": "e7489b590fd999b7bf2bc781ef2f02855e332cc4a7fa1accd69a7eaf7aed7246"
+    },
+    {
+      "path": "docs/design/baran-reference/captures/desktop-section-3.png",
+      "size": 425393,
+      "sha256": "52b43b4cd8cf68e3da265c7b50233d6c695619b01cd7219431bf4938775ebf2b"
+    },
+    {
+      "path": "docs/design/baran-reference/captures/desktop-section-4.png",
+      "size": 163843,
+      "sha256": "254ac7faf1461c3cff42f386891e64129a465debdc3549b6d5cd52d317184811"
+    },
+    {
+      "path": "docs/design/baran-reference/captures/desktop-section-5.png",
+      "size": 71713,
+      "sha256": "ec9ab014a5d202f4d088aba339f8002d8fe34d5d8f969bb84c03e853958a7e5d"
+    },
+    {
+      "path": "docs/design/baran-reference/captures/desktop-section-6.png",
+      "size": 87307,
+      "sha256": "3dcb5fdd3a5220977a3ad1b8a6c2185df90a99f50b050750705c00dcf0317036"
+    },
+    {
+      "path": "docs/design/baran-reference/captures/desktop-section-7.png",
+      "size": 46717,
+      "sha256": "ddc539c24a5c7ec51c3b8026079344df56a356f4df59e24fb2dbb0b4ace2520a"
+    },
+    {
+      "path": "docs/design/baran-reference/captures/map-hover.png",
+      "size": 181828,
+      "sha256": "1ad9342de7cdf21f5d08ba72cd90fb3608fed5061721bcc85e2154f52b84a792"
+    },
+    {
+      "path": "docs/design/baran-reference/captures/mobile-calculator.png",
+      "size": 56619,
+      "sha256": "7c74bff9613924f46e00d0125d02f7315e88393ed510ab2d4266054475dcc951"
+    },
+    {
+      "path": "docs/design/baran-reference/captures/mobile-dashboard.png",
+      "size": 38242,
+      "sha256": "9d0e12aefa0a39bd01ba7b7ed32eb6e9a29b0c92c5b03514c2ed8eb3024fa0d8"
+    },
+    {
+      "path": "docs/design/baran-reference/captures/mobile-full.png",
+      "size": 716425,
+      "sha256": "18883231496fbf597c3dd4eb87d26837b51d4040232281ee95683102f8b5fc24"
+    },
+    {
+      "path": "docs/design/baran-reference/captures/mobile-hero.png",
+      "size": 196428,
+      "sha256": "891c4614f7bd1ebaca77aeea6911f872d92080d4bb509c7ae6f9daead4a267de"
+    },
+    {
+      "path": "docs/design/baran-reference/captures/mobile-map.png",
+      "size": 75809,
+      "sha256": "4a05775fe6c63a47741739eb89abe03d49de9277fa4710c2ff252d3ce7628c6f"
+    },
+    {
+      "path": "docs/design/baran-reference/demo-map/IMPLEMENTATION.md",
+      "size": 2011,
+      "sha256": "5c16b73482023bf15a25e5e3ad5f4d637dc8a78558ea9a8ec523f04fd932bc1a"
+    },
+    {
+      "path": "docs/design/baran-reference/demo-map/browser-report.json",
+      "size": 2597,
+      "sha256": "62e5d63ec80454595f61030b51b0ce19b76e7333e3bff4b96227106225c4d34d"
+    },
+    {
+      "path": "docs/design/baran-reference/demo-map/demo-1024.png",
+      "size": 110070,
+      "sha256": "ab0a5dfb228a6cabc449c3bd4e3fc5fae9ba4db641fb5a2cef23ee04b40151cd"
+    },
+    {
+      "path": "docs/design/baran-reference/demo-map/demo-1440.png",
+      "size": 122722,
+      "sha256": "5730130c8a6cc7b75175472550fb96892e13aa6f3a85f28c14e71ea92f76554e"
+    },
+    {
+      "path": "docs/design/baran-reference/demo-map/demo-320.png",
+      "size": 65364,
+      "sha256": "dfa2387e6f258771bac6c72ca66efdceb881375837a961a7b12e43e8c17b007f"
+    },
+    {
+      "path": "docs/design/baran-reference/demo-map/demo-390.png",
+      "size": 71510,
+      "sha256": "d50a719d0433c06518c81b8bd38472c031fbfa13e9d3b690cb5d03736173623e"
+    },
+    {
+      "path": "docs/design/baran-reference/demo-map/demo-768.png",
+      "size": 90671,
+      "sha256": "fd0ae270c35fb0dec9f374b47f8eda8405f896cf54c02de6aefb6bb647356678"
+    },
+    {
+      "path": "docs/design/baran-reference/implementation/browser-report.json",
+      "size": 2022,
+      "sha256": "2b7380de9b99c7379b11c8a126abbacabc62f126c4ce57fbdeb184924f075a62"
+    },
+    {
+      "path": "docs/design/baran-reference/implementation/cargo-desktop-dashboard.png",
+      "size": 109290,
+      "sha256": "193e8a883240f961958342c5c88addffe8fd735acab1765e20e02cec58e13b5f"
+    },
+    {
+      "path": "docs/design/baran-reference/implementation/cargo-desktop-hero.png",
+      "size": 251451,
+      "sha256": "1a3f6b1609f902c103afa0001a90551efd065e81057dda8e014752393e884aad"
+    },
+    {
+      "path": "docs/design/baran-reference/implementation/cargo-desktop-map.png",
+      "size": 247188,
+      "sha256": "dcb5420654554766292cff11a5b4c4389e167cfafca15e9f87b64e9a2ea11bd5"
+    },
+    {
+      "path": "docs/design/baran-reference/implementation/cargo-mobile-dashboard.png",
+      "size": 67166,
+      "sha256": "1ec3e2cd156af3c14b4ed5c22aae27f731331d38269317909f74c8a686ca939f"
+    },
+    {
+      "path": "docs/design/baran-reference/implementation/cargo-mobile-hero.png",
+      "size": 88494,
+      "sha256": "686caac85937caee7f8c46dcaf94bce057623f6ce5e44012d973511c1ada19b1"
+    },
+    {
+      "path": "docs/design/baran-reference/implementation/cargo-mobile-map.png",
+      "size": 74396,
+      "sha256": "c329cba17dab77d61d40aa8b4f7558c8ff6416292a0577ac4772c28221a7aebe"
+    },
+    {
+      "path": "docs/design/baran-reference/implementation/restaurant-desktop-dashboard.png",
+      "size": 115467,
+      "sha256": "5ddf9a8d7a0228329596f8d4ab9e121803638927363cd6fa14ea61825c8269da"
+    },
+    {
+      "path": "docs/design/baran-reference/implementation/restaurant-desktop-hero.png",
+      "size": 275257,
+      "sha256": "7af4fe4d73120e77cc39d37ffb889b8f0129e55a9be18d44d1fca76ef6acd3b1"
+    },
+    {
+      "path": "docs/design/baran-reference/implementation/restaurant-desktop-map.png",
+      "size": 285027,
+      "sha256": "a836f594451484afbe0be7bc2852a96b82e3395d34eecb4972e549b8680e7ab3"
+    },
+    {
+      "path": "docs/design/baran-reference/implementation/verified-hero-1024.png",
+      "size": 207479,
+      "sha256": "71a3e6a4d14df9bea6d8b7f71404778d438d93a109502435c0192334d1d8b400"
+    },
+    {
+      "path": "docs/design/baran-reference/implementation/verified-hero-1440.png",
+      "size": 261944,
+      "sha256": "e7693d519757fdddc398f8421c64bf778339cfcfbdf6f5defc6e4db3f9b0f045"
+    },
+    {
+      "path": "docs/design/baran-reference/implementation/verified-hero-320.png",
+      "size": 2576,
+      "sha256": "5b013ab35707c11f709e4d121885d7e049680812562149afc6129146f3038107"
+    },
+    {
+      "path": "docs/design/baran-reference/implementation/verified-hero-390.png",
+      "size": 63302,
+      "sha256": "e25eedca5a514e0385001ee1be6d43ebdc1dfd890de7d1ad5d2ccc1b69f8fcb4"
+    },
+    {
+      "path": "docs/design/baran-reference/implementation/verified-hero-768.png",
+      "size": 224051,
+      "sha256": "e85b9dd399ee92dfcb3a26bcff504d6dd985f4d60ae375672c73c1940e3c52e6"
+    },
+    {
+      "path": "docs/design/baran-reference/refined/browser-report.json",
+      "size": 3645,
+      "sha256": "aacfb0fa91f3b286fd4805872f3cb75500db4293ab8285d078137864ad67d03a"
+    },
+    {
+      "path": "docs/design/baran-reference/refined/cargo-1024-features.png",
+      "size": 99757,
+      "sha256": "81dc396bf518c6463caa96bd91852d7e94bf59774122a0528b29f533c821b167"
+    },
+    {
+      "path": "docs/design/baran-reference/refined/cargo-1024-footer.png",
+      "size": 144825,
+      "sha256": "0516270e8b8287117f8e543797865cdec7bd3e799ed40775b4a77112fbae6366"
+    },
+    {
+      "path": "docs/design/baran-reference/refined/cargo-1024-hero.png",
+      "size": 162229,
+      "sha256": "bd37cc0198008011332c3b392c4d0f99b566aad780d6a0270e34503e0503f361"
+    },
+    {
+      "path": "docs/design/baran-reference/refined/cargo-1440-features.png",
+      "size": 105727,
+      "sha256": "2f8b5f9e10b393aa60df1167f5b243d0497a96233453e936283eb69d49d4595d"
+    },
+    {
+      "path": "docs/design/baran-reference/refined/cargo-1440-footer.png",
+      "size": 170954,
+      "sha256": "86ded72be56fd8706354f8639efd6b655745720f7fa82d9b767dd56496c9f49d"
+    },
+    {
+      "path": "docs/design/baran-reference/refined/cargo-1440-hero.png",
+      "size": 197224,
+      "sha256": "aa5a53e17376484e8b36c61f6420de00a383ff32dd93b185e75dbab49fd80ff5"
+    },
+    {
+      "path": "docs/design/baran-reference/refined/cargo-320-features.png",
+      "size": 71279,
+      "sha256": "965e610cf0c13c2f864be49fd693f7de89c90dce5f27aaaca57bcd892ea43def"
+    },
+    {
+      "path": "docs/design/baran-reference/refined/cargo-320-footer.png",
+      "size": 66312,
+      "sha256": "45cc1de4844383abcddccaf54918a0635ec10817dc715d95affd3c440d8cb84f"
+    },
+    {
+      "path": "docs/design/baran-reference/refined/cargo-320-hero.png",
+      "size": 90478,
+      "sha256": "86a200934873af45f81898a00fb325d9daba4c5545ad8f575df936fe80af1ba2"
+    },
+    {
+      "path": "docs/design/baran-reference/refined/cargo-390-features.png",
+      "size": 74458,
+      "sha256": "d3367cb8cd18fcfe8d8e9525bb19be209faaacbe5129d4e06cf31ed39e98dc08"
+    },
+    {
+      "path": "docs/design/baran-reference/refined/cargo-390-footer.png",
+      "size": 69898,
+      "sha256": "6f78973fa335ee1aa6d8187caa3b571c4692465a8460c792720e6c75ab6e5a04"
+    },
+    {
+      "path": "docs/design/baran-reference/refined/cargo-390-hero.png",
+      "size": 103006,
+      "sha256": "649c2503ad1b01c2d6761d6358e0ad05ca783f05741206297f0e189a9465824b"
+    },
+    {
+      "path": "docs/design/baran-reference/refined/cargo-768-features.png",
+      "size": 99539,
+      "sha256": "29b44bcc036b9bcc33425922ebf08b10cba90edb5970f0a9c45741c92fc12b11"
+    },
+    {
+      "path": "docs/design/baran-reference/refined/cargo-768-footer.png",
+      "size": 88922,
+      "sha256": "ae1a67b7347815a23e08ae5acab63996774aa219e8464beb3a75f9a0f91fa626"
+    },
+    {
+      "path": "docs/design/baran-reference/refined/cargo-768-hero.png",
+      "size": 130138,
+      "sha256": "ae0b3b598b8d78200e2f49ccfb60dd385dfa2728c7f82e5667c5d15f08d8467f"
+    },
+    {
+      "path": "docs/design/mobile-header/DESIGN.md",
+      "size": 3834,
+      "sha256": "fc1ea690781b7629305fbb344f540529dd3ddf17b293f893fa8208a14f8acb41"
+    },
+    {
+      "path": "docs/design/mobile-header/implementation.png",
+      "size": 9664,
+      "sha256": "b26bfae8fba3e7913594282d39413212e13964ff3dbc63f8bba2f6e71f06c970"
+    },
+    {
+      "path": "docs/design/mobile-header/reference.png",
+      "size": 10689,
+      "sha256": "97bc8c6ac710c6133a7abe2680c25bf3a951e3751ca60876b5dd605e6b967c62"
+    },
+    {
+      "path": "docs/footer-reference/DESIGN.md",
+      "size": 5451,
+      "sha256": "7a49637e0ce52828944b76b00f38a2e6aa212588034c3b7054217fce42762adf"
+    },
+    {
+      "path": "docs/footer-reference/browser-report.json",
+      "size": 1193,
+      "sha256": "219a5f9f3c2ea288c67cd00cadccc03cca6cdafef4ad53116779e8acaa6d5053"
+    },
+    {
+      "path": "docs/footer-reference/clean-1440.json",
+      "size": 59682,
+      "sha256": "ca9a0b9738681b0c0b08d739953481d5ca933fe64d95cb40d066d30d0e49d711"
+    },
+    {
+      "path": "docs/footer-reference/clean-390.json",
+      "size": 58013,
+      "sha256": "515158b397c3b8cb5c6b7e6e412978f9876cf8b9befa992b59d42cf66d78b934"
+    },
+    {
+      "path": "docs/footer-reference/design-qa.md",
+      "size": 4527,
+      "sha256": "25c2c7a26daafc2de737902ca737597bc7704ae38ccfc48826649fdcad96482e"
+    },
+    {
+      "path": "docs/footer-reference/engine-function.source.txt",
+      "size": 4857,
+      "sha256": "e3a7a3a950ee501f75cb8aa5bfa33da64ffda38c8018d6d5244493fbd3c0c67d"
+    },
+    {
+      "path": "docs/footer-reference/footer-wave.source.txt",
+      "size": 7381,
+      "sha256": "c84ac7a5f015abc2aff76715c6656bde1da9e0e6f393d415ac239631c89a0ffb"
+    },
+    {
+      "path": "docs/footer-reference/footer.css",
+      "size": 6978,
+      "sha256": "b382105ecaea4fb526ca4b87ba0af49b915b709e624ecbd5340ec80907824190"
+    },
+    {
+      "path": "docs/footer-reference/global.css",
+      "size": 21949,
+      "sha256": "ca03c69dc1812bfd4a494125a513543368cdccaa1cc65d227d7cf2a467e57cc9"
+    },
+    {
+      "path": "docs/footer-reference/captures/comparison-1440.png",
+      "size": 899304,
+      "sha256": "f47aba58c8072a2c12995da2623a36827d7345db4132f30768c0aa65ba53c8e0"
+    },
+    {
+      "path": "docs/footer-reference/captures/comparison-390.png",
+      "size": 346342,
+      "sha256": "731ed9bcb2b9cbfc2f3515c5b8fb2d64abc8228f4786467d87f625cfda8fb2cc"
+    },
+    {
+      "path": "docs/footer-reference/captures/footer-1440.png",
+      "size": 384779,
+      "sha256": "2447bc435f7d3f74041052b3671ff00bab725667a8c9df41f35f2ec49c671f45"
+    },
+    {
+      "path": "docs/footer-reference/captures/footer-390.png",
+      "size": 172894,
+      "sha256": "82dffedf8c80bcffd992c4c08feb34a78765bfdf3ebbe20f2504f7b1e36639e5"
+    },
+    {
+      "path": "docs/footer-reference/captures/reference-1440.png",
+      "size": 390673,
+      "sha256": "f3058e9d15ad186ee584224951c7659ca818d4aa0bbbe57660b0d21b316651c5"
+    },
+    {
+      "path": "docs/footer-reference/captures/reference-390.png",
+      "size": 181037,
+      "sha256": "6aec34465af4b65c2518081700b3f8e57cfde5b8d7a60514f1faf548ee8f04ac"
+    },
+    {
+      "path": "docs/phase3-measurement/ai-visibility-log.csv",
+      "size": 201,
+      "sha256": "5b844ef2d412464003caf6ec3ab564d0b318e789591a0a78f8f579ee727cefff"
+    },
+    {
+      "path": "docs/phase3-measurement/backlinks-log.csv",
+      "size": 106,
+      "sha256": "0be772f6a092551e4c2d8ee597ce308b8ee2fee06aeb7c9fffdef7e45951181a"
+    },
+    {
+      "path": "docs/phase3-measurement/gsc-pages-template.csv",
+      "size": 42,
+      "sha256": "907609f18b47062ee2010420bb87ad3d08c9818530f08ca3050a19a9484ba634"
+    },
+    {
+      "path": "docs/phase3-measurement/gsc-queries-template.csv",
+      "size": 44,
+      "sha256": "413f0f2dff8ea44f0af0ef02ffeb8a47616de0a948d8bd181bc1469c4b3de37d"
+    },
+    {
+      "path": "docs/phase3-measurement/gsc-query-page-template.csv",
+      "size": 43,
+      "sha256": "7a67e739218f861ce239b25ad7a4d651e3cfb71904678d21a472010e7fa08334"
+    },
+    {
+      "path": "docs/phase3-measurement/keyword-groups.json",
+      "size": 3332,
+      "sha256": "dd99fca9050d9cd24100f6c96f137505456857cd1ef0c93ffbb45ed5e125758f"
+    },
+    {
+      "path": "docs/phase3-measurement/leads-log.csv",
+      "size": 113,
+      "sha256": "6d299191e879c7e5bb4c54dcc019aab1ef2aa7496a3fe532aa7df5739382414b"
+    },
+    {
+      "path": "lib/afghanistan-provinces.ts",
+      "size": 58379,
+      "sha256": "8a7817cd96595288853a65ff350bbf7dd7a11fcf760bcb78906c492fccc2ec7e"
+    },
+    {
+      "path": "lib/blog-content.ts",
+      "size": 117824,
+      "sha256": "2686a46190d1253cb0888b49e572011c6a72f0441303516ff9c38bb67766d484"
+    },
+    {
+      "path": "lib/breadcrumb-details.ts",
+      "size": 847,
+      "sha256": "54e4363c0637baa160fa2ab647fa4c8147e4deb0168e9318e3e3bd8aee566277"
+    },
+    {
+      "path": "lib/breadcrumbs.ts",
+      "size": 1764,
+      "sha256": "c962989497bc18bd6f265575d0699dc9ab558cb0fdd5037c3270aded21ddfaf4"
+    },
+    {
+      "path": "lib/case-studies.ts",
+      "size": 40259,
+      "sha256": "08ae74419e7073a6b2d49c7c0c88457c0adcdfcd637deb14bc27252675776d53"
+    },
+    {
+      "path": "lib/lead.ts",
+      "size": 3228,
+      "sha256": "a6a6cc0b16dbab122234ecc23d896c6c130929d3edd0a67fa9bc9fc703a80bb2"
+    },
+    {
+      "path": "lib/mashal-case-study.ts",
+      "size": 1834,
+      "sha256": "a77d543e5984d9e41543b10e7fe56012f8d56481cc291692abcc410d5471d821"
+    },
+    {
+      "path": "lib/mashal-features.ts",
+      "size": 10416,
+      "sha256": "3ee9010d83986749711dbfca9b3eedb4aa2e7cfc7fbe261ed5c258dedf1ba122"
+    },
+    {
+      "path": "lib/mashal-image-placeholders.json",
+      "size": 3805,
+      "sha256": "35e64445c977562583d177d499e880a9469ac063aa05ee2caf544e88fdcec388"
+    },
+    {
+      "path": "lib/mashal-navigation.ts",
+      "size": 1586,
+      "sha256": "0a397d2a6b2cb80d6735b1c7c2ae5d58acb213a0dd121af91d73885d0e688926"
+    },
+    {
+      "path": "lib/mashal-paths.ts",
+      "size": 695,
+      "sha256": "d0f030d36e4cc78aaa2247c33199f69b61fec946154e41ae2abb427d8123a724"
+    },
+    {
+      "path": "lib/mashal-product-content.ts",
+      "size": 3113,
+      "sha256": "7f460a3892a23aba8c9c7cb0966fa9d050d75e77b417fe3320b368c35bdfd4b2"
+    },
+    {
+      "path": "lib/mashal.ts",
+      "size": 53632,
+      "sha256": "9460dcddfd6dbe2e68cd8a7ffaa19b3e196a36f8328aa76f1fab62b13dd3f8b1"
+    },
+    {
+      "path": "lib/metadata.ts",
+      "size": 2471,
+      "sha256": "ec208006d4c8ca59500db49a168b7710478374a8ad64da2b1f9ecd2c1a61720b"
+    },
+    {
+      "path": "lib/portfolio-data.json",
+      "size": 10914,
+      "sha256": "64955f9037a2f2a9a7c368d595a3a2b2cb208bf3301dcb056fe455fd089fbf38"
+    },
+    {
+      "path": "lib/product-reference-paths.ts",
+      "size": 275,
+      "sha256": "8fec95da7929fab178ab433ec2306980fac1e80e31ee98ce776cc765fd659d45"
+    },
+    {
+      "path": "lib/seo.ts",
+      "size": 10581,
+      "sha256": "6dacf2471a4e092496d5590e2abd517ff84eb4112e386a3cc7bee50bd8d8fa1b"
+    },
+    {
+      "path": "lib/services.ts",
+      "size": 6711,
+      "sha256": "4953f4edb6a5043f447f20732ee4d1d7d76775e6dee56c90e4f02435170c45c8"
+    },
+    {
+      "path": "lib/site-content.ts",
+      "size": 4117,
+      "sha256": "f4ba1c1242b6c308e1b0a7dc424280c9c805cc91432d0b10d6a3b2e56389c44b"
+    },
+    {
+      "path": "lib/software-product-paths.ts",
+      "size": 647,
+      "sha256": "6bc7b1e126efa522ae685508b603ea3c61de1d8636281293b6783fc2641b42e8"
+    },
+    {
+      "path": "lib/software-products.ts",
+      "size": 76635,
+      "sha256": "9686e241009dc77fd9a3184588ab6068e63ba5a6494cecde9cf804c1bd7e0383"
+    },
+    {
+      "path": "lib/team.ts",
+      "size": 2857,
+      "sha256": "8016e4ac17444a10f2d8e65fd5a6c997b59194134e6dc0a08fded2abaf46ea27"
+    },
+    {
+      "path": "lib/whatsapp-link.ts",
+      "size": 1357,
+      "sha256": "b8c43cf70a08cad47f59dfe8b363daacae4ef61d1284e3c94692c1103712f411"
+    },
+    {
+      "path": "lib/whatsapp.ts",
+      "size": 4870,
+      "sha256": "23c673c9e7532646973e1425eb20ca50ed312f66cac9d46204e9365c42911298"
+    },
+    {
+      "path": "public/fonts/IRANYekanXFaNum-Bold.ttf",
+      "size": 84964,
+      "sha256": "d1496589b6847c4a9b555bdbdf938838e2c29fe1375eb09a038155e1a28fe7db"
+    },
+    {
+      "path": "public/fonts/IRANYekanXFaNum-Bold.woff2",
+      "size": 27424,
+      "sha256": "f0c4f3ce2c7f9c29c47a9940868cb7e8718d6380c85dbf4ffc7164b8b02ed5b9"
+    },
+    {
+      "path": "public/fonts/IRANYekanXFaNum-ExtraBlack.ttf",
+      "size": 83724,
+      "sha256": "a4e6de919ea64cf6c5fc65a1acc25bf6bf7dbb541fceeb36ed174951c3da8c05"
+    },
+    {
+      "path": "public/fonts/IRANYekanXFaNum-ExtraBlack.woff2",
+      "size": 26516,
+      "sha256": "f227d8af92ed2a55912690d5372ef31027b9c656a498de22f96f66ec2b4e23a1"
+    },
+    {
+      "path": "public/fonts/IRANYekanXFaNum-Light.ttf",
+      "size": 85712,
+      "sha256": "d339ac24cfa4f0e897e08a5595711cea53f40124ced8cfa1aa41d223e81d9cc0"
+    },
+    {
+      "path": "public/fonts/IRANYekanXFaNum-Light.woff2",
+      "size": 26776,
+      "sha256": "03a6c41c41f9f751353558db1556cb51cc35c014529285119e61bb2584f226d4"
+    },
+    {
+      "path": "public/fonts/IRANYekanXFaNum-Medium.ttf",
+      "size": 85392,
+      "sha256": "8280274331e5fdf833e7fc17a34f5568cb0fbffa0f9565ed40faaf559404c542"
+    },
+    {
+      "path": "public/fonts/IRANYekanXFaNum-Medium.woff2",
+      "size": 27400,
+      "sha256": "75e185cb3720e3c94e59e1f1055def787d38b21dec77ae4e7077bae18822fbef"
+    },
+    {
+      "path": "public/fonts/IRANYekanXFaNum-Regular.ttf",
+      "size": 84820,
+      "sha256": "18892ffc31be2992d32e96b0dc992b939a3b862d1c09d623d0f7fc0e875119f8"
+    },
+    {
+      "path": "public/fonts/IRANYekanXFaNum-Regular.woff2",
+      "size": 24904,
+      "sha256": "4b4b95cd312272491c015dbae5b692aae5894e725f001a0729e2da35f8424b60"
+    },
+    {
+      "path": "public/images/Group-48097219.png",
+      "size": 311,
+      "sha256": "7f44d416fa628b4ccdb6cfc9fb4eed479949a34228e11fefbdc9eb018d6bd258"
+    },
+    {
+      "path": "public/images/Group-48097231.png",
+      "size": 358,
+      "sha256": "48451ba15bf3c052139490b1febdb8637807c548927fadd9e2019a9861de4702"
+    },
+    {
+      "path": "public/images/Group-48097535.png",
+      "size": 1224,
+      "sha256": "27103c740be58c9544648014efa69bae79d6c72e35b3a9053479844b1365bb15"
+    },
+    {
+      "path": "public/images/Group-48097537.png",
+      "size": 1445,
+      "sha256": "79fdafea1f365037bdad47e8f0ccdc64a97cbedc16823cc760cd645362f82ba0"
+    },
+    {
+      "path": "public/images/IMG_06691.jpg",
+      "size": 63535,
+      "sha256": "1eb01e86205d5fca1be0148e699df31e9691e71c82c7f344bffd6846170b4f5d"
+    },
+    {
+      "path": "public/images/Mask-Group-ac.png",
+      "size": 1606,
+      "sha256": "ec43111e2b3574150210c05fed69c7e6dd18cd5dab85ea04a9811639b4aa6f29"
+    },
+    {
+      "path": "public/images/aboutus.webp",
+      "size": 41352,
+      "sha256": "d7314c6a4f13e4b07e7c2b7dd8742364d4c990f61c9c96f4860a3150fae7398f"
+    },
+    {
+      "path": "public/images/ali.webp",
+      "size": 41674,
+      "sha256": "9c70e300700ebd596a104254ffa88f4546c0daaf78f6c6d55d3890a12a3365f0"
+    },
+    {
+      "path": "public/images/arrow-dotted.png",
+      "size": 1560,
+      "sha256": "b20b74632dbab82a01e161dbb0cc51512c4614ad81156de0f3723726e5cb15f6"
+    },
+    {
+      "path": "public/images/banner.webp",
+      "size": 64454,
+      "sha256": "a1e5af4b5bdc7592e296fea454403b060a17fba871e4f824f8034ed4b4fd8946"
+    },
+    {
+      "path": "public/images/banner2.webp",
+      "size": 65500,
+      "sha256": "9faf9b6e803373b64d557e6cb9cf3b409490ae3314e281459c6baeb0797fc58a"
+    },
+    {
+      "path": "public/images/banner3.webp",
+      "size": 59974,
+      "sha256": "f9b6cc1958784b6074252b701c09f86999538f4b862d93081060fa44c6ee0745"
+    },
+    {
+      "path": "public/images/contact-call.png",
+      "size": 1348,
+      "sha256": "b65ac7c223c0a277b6e653cc30887b826f2c3460e9f929d3c1745a2a274504e9"
+    },
+    {
+      "path": "public/images/contact-email.png",
+      "size": 1162,
+      "sha256": "0b6be00dae813e9b5f1717eb5b3a51b8f17a517f793d3c15c8d7b627ebfcf37d"
+    },
+    {
+      "path": "public/images/contact-loc.png",
+      "size": 1582,
+      "sha256": "2b33f882a6028a21eeb2433a83bcb1556848646e780a68edff6f3ab1527ada3c"
+    },
+    {
+      "path": "public/images/database.webp",
+      "size": 35034,
+      "sha256": "d13a603a2131d2d11ac2a7ccb72e71fa1fe21774403d4cd252de41d434e93e30"
+    },
+    {
+      "path": "public/images/experience-logo-m.png",
+      "size": 2706,
+      "sha256": "2cec32eed4edf76df22d67df7a45289cd579b9b86732d1bdc2a8f9c834cfc5da"
+    },
+    {
+      "path": "public/images/experience-logo.png",
+      "size": 2805,
+      "sha256": "dd4a82b326bab12de580a13f6edf3487859afed2756343ae8b2af357c16b7891"
+    },
+    {
+      "path": "public/images/graphic.webp",
+      "size": 35774,
+      "sha256": "383581f98c86cc5d409014ccab7ba325213f2555a1471930ff3c0cf429cd7691"
+    },
+    {
+      "path": "public/images/location.png",
+      "size": 875,
+      "sha256": "b59bf8af6df59037e80ff5c60a82697674a2f5212e27f122a289ab5b3ac1ef74"
+    },
+    {
+      "path": "public/images/mahdi.webp",
+      "size": 52630,
+      "sha256": "92b4d3fda0b5ce32aa9b1311493c5b1c5c9cacf8d38ea5fa98cdd09a3a9fe629"
+    },
+    {
+      "path": "public/images/monitor.png",
+      "size": 476,
+      "sha256": "4674ecf0dd3b05002f2a3568412169260904ca852ec3340e0dadd4576df79c16"
+    },
+    {
+      "path": "public/images/novatech-logo-social-v2.webp",
+      "size": 19606,
+      "sha256": "e89f17b576c29bdd185b1d6a41cab9918ef157a6e7e0f9b6047106dbe194df6e"
+    },
+    {
+      "path": "public/images/novatech-logo-square.webp",
+      "size": 11984,
+      "sha256": "50b331c387a03fc55e183bdda42567841aaded2ddc529606da7e0c3bffe69944"
+    },
+    {
+      "path": "public/images/novatech-logo-v2.webp",
+      "size": 21964,
+      "sha256": "919179fe07f5c63b12327aa5bf230a950ed820b592a20f259e06bc17492944b7"
+    },
+    {
+      "path": "public/images/novatech-support-agent.webp",
+      "size": 30338,
+      "sha256": "9429620f3c9829bfd192186a2e32f397cd07a1f4e81393a71330bb0ff0fe9e21"
+    },
+    {
+      "path": "public/images/operator-image.png",
+      "size": 30287,
+      "sha256": "390c0b894d27314162ab4107d747afbbb594292c5e33903446d7d314a9041174"
+    },
+    {
+      "path": "public/images/project-logo-m.png",
+      "size": 2431,
+      "sha256": "b7b7c802cbe901a0ecba9d6aa1776bbec37825bb79012d10c8988dde0b27959c"
+    },
+    {
+      "path": "public/images/project-logo.png",
+      "size": 2531,
+      "sha256": "fb540c918945898ed469baca0801363573beba2197077cce871b3a494d42f30a"
+    },
+    {
+      "path": "public/images/quote-up.png",
+      "size": 590,
+      "sha256": "93928d89e417b23406860846ffd1776777fbe056f9233a01687efe03e4aa0bca"
+    },
+    {
+      "path": "public/images/signature.jpg",
+      "size": 2493,
+      "sha256": "c6010f00ca0006bba816276b8faaeb7cd6a3b329c8076c6a4d326793c804c94e"
+    },
+    {
+      "path": "public/images/signature2.png",
+      "size": 2538,
+      "sha256": "53220e93917d72d962b8955f9f7bb5ef23091fbe89b19ff8c4863f1e8c87a17e"
+    },
+    {
+      "path": "public/images/spiner-logo-1.webp",
+      "size": 7432,
+      "sha256": "87c95ec89493c95996a3d0512ddef4d9d2c19d02da6a91461205377ee4f539ec"
+    },
+    {
+      "path": "public/images/spiner-logo-2.webp",
+      "size": 4316,
+      "sha256": "9ca80906069668b01fb682288481aed087e68513697d2690e888c39275623cc0"
+    },
+    {
+      "path": "public/images/spiner-logo-3.webp",
+      "size": 5394,
+      "sha256": "11a3b6b61ba47c942962e74365304ac6c9edcd649d36a9b3730b3b00c039f8bb"
+    },
+    {
+      "path": "public/images/spiner-logo-4.webp",
+      "size": 5720,
+      "sha256": "a4d9585fc35b081b89098e3a1bd7578fdcff67681efeddce253301607b22f52c"
+    },
+    {
+      "path": "public/images/spiner-logo-5.webp",
+      "size": 3060,
+      "sha256": "4e9938d78bb5ed2b30cc3e05446183c2bb23bc8cb917dad44a1b623778b9c8b4"
+    },
+    {
+      "path": "public/images/star.png",
+      "size": 6222,
+      "sha256": "e5359ef82157e5997445beaa43044c82198252356e300901b22708a0c9d348a9"
+    },
+    {
+      "path": "public/images/step1-logo-about.png",
+      "size": 2487,
+      "sha256": "c9e03f3a09a15bade0ad6715ea335e1d83220582dddbd41814e02cd9d6717990"
+    },
+    {
+      "path": "public/images/step2-logo-about.png",
+      "size": 2126,
+      "sha256": "b955a190f3f956bfbbdf59a89e5ef99c5234c10d4c21f708dd5d279d6f3cd6b6"
+    },
+    {
+      "path": "public/images/step3-logo-about.png",
+      "size": 3873,
+      "sha256": "5553dfc08ecc2849368dc02aebad86a1aace38f2c0c5e3b905e78ce9503f37ca"
+    },
+    {
+      "path": "public/images/step4-logo-about.png",
+      "size": 2384,
+      "sha256": "975c627503d8a43c53c500954d3409eba4323435a29eb63e24267ec447bdfc47"
+    },
+    {
+      "path": "public/images/web-des-lg.png",
+      "size": 2156,
+      "sha256": "0b18fe9a697ee6716a92b764036662603aeb1b1ab58f0b335cd49cfada09d495"
+    },
+    {
+      "path": "public/images/web-des.png",
+      "size": 2121,
+      "sha256": "54e24343a59ceae65dc0ca51385442ee36c20604e8aeeb7c93f19bab6c11a960"
+    },
+    {
+      "path": "public/images/web.webp",
+      "size": 27440,
+      "sha256": "40ab707dfeed75a8202ef1c49944f06db28aa687ef6a816bf4a8e7e794815c70"
+    },
+    {
+      "path": "public/images/website-logo.jpg",
+      "size": 58740,
+      "sha256": "cc04423106b1fbf37b12ed784db2295dfa9730446758955fc396341fa4bd2afb"
+    },
+    {
+      "path": "public/images/about/novatech-office-team.webp",
+      "size": 76908,
+      "sha256": "8d8acceab6ca689b3a0513dffdad833927b717957c5152fcc4988656e60ea7be"
+    },
+    {
+      "path": "public/images/about/novatech-team-at-work.webp",
+      "size": 80242,
+      "sha256": "d29759ff03f127d1f4ee2ffd952468cde8a7ed9eb69e352ddc434af27333ac69"
+    },
+    {
+      "path": "public/images/avatar/article-01-accounting-software-branded.webp",
+      "size": 28464,
+      "sha256": "ca3d79995baf8b5c3b2dde237106dd772278ac1b3ed50a3ad018fdd4a2cbef19"
+    },
+    {
+      "path": "public/images/avatar/article-02-database-design-branded.webp",
+      "size": 20868,
+      "sha256": "079c2d3c9675040f3bec523e18b23de44df233ca8454e1d3b64b99e07ab05d64"
+    },
+    {
+      "path": "public/images/avatar/article-03-migrate-excel-branded.webp",
+      "size": 25658,
+      "sha256": "ee0d9e02005a3e85df1e87dc731ad32ec57602914cc5f539efb1d87309003b57"
+    },
+    {
+      "path": "public/images/avatar/article-04-management-dashboard-branded.webp",
+      "size": 22932,
+      "sha256": "4001d45c1f0c5852e68f2ed12a77995ad98eb26cd24deaa72f06f67cac7e7e4b"
+    },
+    {
+      "path": "public/images/avatar/article-05-corporate-website-herat-branded.webp",
+      "size": 26134,
+      "sha256": "a30719a0e5106193da33b79b3520a949b798d338af1c63b519e56c2444b287bc"
+    },
+    {
+      "path": "public/images/avatar/article-06-custom-vs-off-shelf-branded.webp",
+      "size": 33984,
+      "sha256": "04b5131bd31ed7f515084b608c8350565d3f182f086d31a7491d3d2e9b804c51"
+    },
+    {
+      "path": "public/images/avatar/article-07-what-is-erp-branded.webp",
+      "size": 27636,
+      "sha256": "dea3874a2c2b0356d9794fb945cfef9b780b3cc34596eb544ab9b3d686fdbc50"
+    },
+    {
+      "path": "public/images/avatar/article-08-database-vs-excel-branded.webp",
+      "size": 28404,
+      "sha256": "b5837a604140b33d3cce5db5758ef4b436cbcb3d0eafdd0b29640fcd746a0d81"
+    },
+    {
+      "path": "public/images/avatar/article-09-oil-gas-software-branded.webp",
+      "size": 27900,
+      "sha256": "a6faf8510d0c3d9e64a0988e5a926a15b4c5a11f94a8f0e3ea1475219c84e8fd"
+    },
+    {
+      "path": "public/images/avatar/article-10-custom-software-cost-branded.webp",
+      "size": 28816,
+      "sha256": "7440c77066b4a46225ce0b206cf13e8560b3312d1c2f7bc51bf0d5f5059c7242"
+    },
+    {
+      "path": "public/images/avatar/article-11-website-cost-afghanistan-branded.webp",
+      "size": 28916,
+      "sha256": "d29e996822138c288df5e0f29e90690140d6bada1b203ed3681f1b7ab72257d1"
+    },
+    {
+      "path": "public/images/avatar/article-12-oil-contract-workflow-branded.webp",
+      "size": 32964,
+      "sha256": "7f39a2ebe8869c8dd776a2eee4494915135141cfada7e5288e1c6094947f5291"
+    },
+    {
+      "path": "public/images/avatar/article-13-fuel-loss-control-branded.webp",
+      "size": 25058,
+      "sha256": "17f61414930ea39004d6f16d9264fcc09519fc7ce75a9bd9398363d0acfe812b"
+    },
+    {
+      "path": "public/images/avatar/article-14-fuel-tank-inventory-branded.webp",
+      "size": 28436,
+      "sha256": "0f7cbcb84b6e5006f375a062539b74ea1439756a0a7db7d307d2c388e46bd7b9"
+    },
+    {
+      "path": "public/images/avatar/article-15-multi-currency-accounting-branded.webp",
+      "size": 29204,
+      "sha256": "fec1c04bdfc4cbb5b542388d921f2c57b172b63d5bf08214f6f0353bd0f451f1"
+    },
+    {
+      "path": "public/images/avatar/article-16-tanker-logistics-branded.webp",
+      "size": 35994,
+      "sha256": "409b2946e97738f0ea3c53dc16c7a4ee5b2a6c240024bf7fe2ce5cfb9862beaa"
+    },
+    {
+      "path": "public/images/avatar/article-17-oil-cargo-profitability-branded.webp",
+      "size": 23588,
+      "sha256": "fbd9c79efae4d4f6e5cf9aebd664cd9eae89ab73c35e7f7282ffe1d903f6142b"
+    },
+    {
+      "path": "public/images/avatar/article-18-oil-partner-settlement-branded.webp",
+      "size": 32206,
+      "sha256": "11f45c24533d22c02e60d56973bb33f0d86f69e48dd6e3e98f63b36b3b7484d5"
+    },
+    {
+      "path": "public/images/avatar/article-19-choosing-software-company-herat-branded.webp",
+      "size": 36192,
+      "sha256": "19d2c50d62a946a6fb4ad48a2f60739c44297dc4a8d65c07116099bb903dd9e1"
+    },
+    {
+      "path": "public/images/benefits/accounting-software-1.svg",
+      "size": 3593,
+      "sha256": "f5e8d0440c885f562d915aac5cc1ab08841e823d50f5b513a20d6d3ffdc66599"
+    },
+    {
+      "path": "public/images/benefits/accounting-software-2.svg",
+      "size": 3526,
+      "sha256": "29027ecccc0fddbe750d733804539a9aa0992adc9f7f6c0c196f28afbff5a4c5"
+    },
+    {
+      "path": "public/images/benefits/accounting-software-3.svg",
+      "size": 2677,
+      "sha256": "87088b9acb5d2f8a0e602ce47a31f944e80836a0c2fd6a723c28f152a7594d6a"
+    },
+    {
+      "path": "public/images/benefits/accounting-software-4.svg",
+      "size": 3461,
+      "sha256": "74f2cd11f5f0acae44be73cf94d0141ac86ea8b5bc2e6b728478fb7bed88ea9f"
+    },
+    {
+      "path": "public/images/benefits/attendance-system-1.svg",
+      "size": 3656,
+      "sha256": "dbe6688c525cb680f6cbe2fae71f3005c829cb4f626ba2205db7d9baf268d927"
+    },
+    {
+      "path": "public/images/benefits/attendance-system-2.svg",
+      "size": 4058,
+      "sha256": "de2e4d63a6c636549f6471670aceba9ef8e04875426f1386811262cc09264a7b"
+    },
+    {
+      "path": "public/images/benefits/attendance-system-3.svg",
+      "size": 4435,
+      "sha256": "f3fc8f8456506ee5117d0ed507668cfe6ba3ba87a44dc1062ee9ea1d494f40ad"
+    },
+    {
+      "path": "public/images/benefits/attendance-system-4.svg",
+      "size": 4874,
+      "sha256": "276842a12df35f280cef3d43e250cd88618dca7b96b0449d6559423fc2250d23"
+    },
+    {
+      "path": "public/images/benefits/fuel-station-management-system-1.svg",
+      "size": 3942,
+      "sha256": "8c0f7d2d4ee9507e8f0ed14aa7e207e50db6526bd36667b2d4a42bd74fe586b6"
+    },
+    {
+      "path": "public/images/benefits/fuel-station-management-system-2.svg",
+      "size": 3430,
+      "sha256": "90d3cb4650d917b46dc0d44e3550aec36bb1d107342716b55144ab1467b41822"
+    },
+    {
+      "path": "public/images/benefits/fuel-station-management-system-3.svg",
+      "size": 4502,
+      "sha256": "7f5d35385fabf9820acf95414cd793b87554697920f4f9fe5c7a2273057f2b14"
+    },
+    {
+      "path": "public/images/benefits/fuel-station-management-system-4.svg",
+      "size": 4133,
+      "sha256": "a6002eebb77be9074f6f46dd77ec70db1a58c30ceef7947e75b1b1f923618274"
+    },
+    {
+      "path": "public/images/benefits/logistics-management-system-1.svg",
+      "size": 3585,
+      "sha256": "d8f13fe88aa7f4ed6ac10e6ae869bdbf5ae8b7ba25299dca3e982bf6182c89cf"
+    },
+    {
+      "path": "public/images/benefits/logistics-management-system-2.svg",
+      "size": 4194,
+      "sha256": "93c74b66718c84117044487d0c5561de0357a54bc91d5a48e753775772e6ac42"
+    },
+    {
+      "path": "public/images/benefits/logistics-management-system-3.svg",
+      "size": 3462,
+      "sha256": "b667499e9786b46ab4b80b5c488c83f172cb3c1f03147d6b2bca81516b7a2896"
+    },
+    {
+      "path": "public/images/benefits/logistics-management-system-4.svg",
+      "size": 5174,
+      "sha256": "f802b680396ee111041886920051fc00530cfc1763133dcdead57a527e6200b7"
+    },
+    {
+      "path": "public/images/benefits/oil-and-gas-software-1.svg",
+      "size": 3724,
+      "sha256": "c34c65ca4c68fda7d2b5f2cb62c3e4cc8a40d0cae9d948938985f314a7479552"
+    },
+    {
+      "path": "public/images/benefits/oil-and-gas-software-2.svg",
+      "size": 3937,
+      "sha256": "3c6973ee4e201b91910535fefb083b837e8cadfd7d60dc87778828d8c136fc8f"
+    },
+    {
+      "path": "public/images/benefits/oil-and-gas-software-3.svg",
+      "size": 4785,
+      "sha256": "2dd24a04e4021abbd718303135473aa83332062231022c9d3fd396b34c45eaf1"
+    },
+    {
+      "path": "public/images/benefits/oil-and-gas-software-4.svg",
+      "size": 3090,
+      "sha256": "0fb69c1da2a025fa31b9a486ac776cde5afb7b3d70725cdd5b6ca1c3be5d55f0"
+    },
+    {
+      "path": "public/images/benefits/restaurant-pos-1.svg",
+      "size": 3834,
+      "sha256": "7e2de192b3787dba9cc289b0821200f7cede8d3a2b1a0a0302c852bfbe029d1e"
+    },
+    {
+      "path": "public/images/benefits/restaurant-pos-2.svg",
+      "size": 4441,
+      "sha256": "20332b85100f09fb2e7cd58d43063103295d5d88a5aa1f2d39967240a5aa2bca"
+    },
+    {
+      "path": "public/images/benefits/restaurant-pos-3.svg",
+      "size": 4454,
+      "sha256": "0999c11042a07be2dbb6afd4a26643e5072dc75c23558683ed23187ff60cbf56"
+    },
+    {
+      "path": "public/images/benefits/restaurant-pos-4.svg",
+      "size": 4347,
+      "sha256": "7f89322f5f7e155a28516658600d0394e2f3f405151cf002378297d0eb85b011"
+    },
+    {
+      "path": "public/images/benefits/shared-1.svg",
+      "size": 3401,
+      "sha256": "648254be5b0196a172f97d2de03b1ad28747b1da6026205cf11264441a5eb57d"
+    },
+    {
+      "path": "public/images/benefits/shared-2.svg",
+      "size": 3343,
+      "sha256": "d24224950ae74c0f0aa27e3756f44a4913c5631133bfe9dd2131663a2213e0c2"
+    },
+    {
+      "path": "public/images/benefits/shared-3.svg",
+      "size": 3554,
+      "sha256": "5fd12c762ae7be89290aa1b00f5d4ec65753d7208f717d0d0a6e6ffb595f8e41"
+    },
+    {
+      "path": "public/images/benefits/shared-4.svg",
+      "size": 3469,
+      "sha256": "7bd4df4ba9bafee4bc41e5e7d1a005cbcd4d77e7f04bf554a4f0455b4ec25057"
+    },
+    {
+      "path": "public/images/benefits/supermarket-management-system-1.svg",
+      "size": 3829,
+      "sha256": "57eb242a1b9209d5d066c2cae92458927e85d2daf2ea758356cde482471aafd9"
+    },
+    {
+      "path": "public/images/benefits/supermarket-management-system-2.svg",
+      "size": 3726,
+      "sha256": "26cdc0f84d8d85c162ab213f2ec0edcbb03c55875580b3fcfca892f3ad40b21a"
+    },
+    {
+      "path": "public/images/benefits/supermarket-management-system-3.svg",
+      "size": 3815,
+      "sha256": "2d7b340b9d85f85df3eff646480005b7a2404434dbbf95de43dee31d08760860"
+    },
+    {
+      "path": "public/images/benefits/supermarket-management-system-4.svg",
+      "size": 4583,
+      "sha256": "362ea183baaedb25cad44337e1d36fc203f14c50d78fd05e7080bb58608e3601"
+    },
+    {
+      "path": "public/images/benefits/tailoring-management-system-1.svg",
+      "size": 3163,
+      "sha256": "4cf1be005143211bb30888ac1969aef8fe9e763c8b37b26b4911c0d0e8f2f5a4"
+    },
+    {
+      "path": "public/images/benefits/tailoring-management-system-2.svg",
+      "size": 3843,
+      "sha256": "424e9f241f86d5cc77ab428a2057fbcbee8b747e411ff57f713e75ec7a8141aa"
+    },
+    {
+      "path": "public/images/benefits/tailoring-management-system-3.svg",
+      "size": 4342,
+      "sha256": "f446cd6b82d4c21627914bd18e2af7c296995fd2f2568ba10370efaefca2d671"
+    },
+    {
+      "path": "public/images/benefits/tailoring-management-system-4.svg",
+      "size": 3827,
+      "sha256": "6fd0b6e58ad9895e606f15ceed250abf257e5d0be9450fec07c47938a1f96c47"
+    },
+    {
+      "path": "public/images/benefits/travel-agency-system-1.svg",
+      "size": 3484,
+      "sha256": "fce82807a74a55c2cccf6e088ecdcf807dc5efce7f1e5ae8148eb7c6928ee291"
+    },
+    {
+      "path": "public/images/benefits/travel-agency-system-2.svg",
+      "size": 3482,
+      "sha256": "8058163b506637b782ff47d091c0655b5e69e161a4596433560c9da73940c1fd"
+    },
+    {
+      "path": "public/images/benefits/travel-agency-system-3.svg",
+      "size": 3810,
+      "sha256": "c2ea5e6438b701eb6edbfe953de2bf595c4f1b7e30414dacb68f1bfb8badce54"
+    },
+    {
+      "path": "public/images/benefits/travel-agency-system-4.svg",
+      "size": 4874,
+      "sha256": "ebf0c26056e0044650f86aa39f472b83577fe426c46d64ba533461588d78750a"
+    },
+    {
+      "path": "public/images/benefits/warehouse-management-system-1.svg",
+      "size": 3560,
+      "sha256": "bb6b93ca93ca1df55ca7a91e9f38bf9ad990b4358f130ecb92ed28d7acbfcd84"
+    },
+    {
+      "path": "public/images/benefits/warehouse-management-system-2.svg",
+      "size": 3744,
+      "sha256": "8aa32d63d48e752ed455b252239cf8775f1a4ba2942df301ca6aecebe70b0c8d"
+    },
+    {
+      "path": "public/images/benefits/warehouse-management-system-3.svg",
+      "size": 4204,
+      "sha256": "fa12ee7f9a14e045cbff547e433fe5d2b8ed3054a5d8f81c8e2757005704e7fb"
+    },
+    {
+      "path": "public/images/benefits/warehouse-management-system-4.svg",
+      "size": 3397,
+      "sha256": "98ab6af2f721f3e1a0845c7d1791be87a6ad50c824f284a31121166b8240997c"
+    },
+    {
+      "path": "public/images/brand/icon-192.png",
+      "size": 10054,
+      "sha256": "7e77c482751c8a907a07685df9044b4bd27d3c8cf3e16cf8a6fc28c346d0d635"
+    },
+    {
+      "path": "public/images/brand/icon-512.png",
+      "size": 31128,
+      "sha256": "9f99093676a2472caf553d332170b7834a46dbccb30fbc6ff7681eef8f60eee4"
+    },
+    {
+      "path": "public/images/brand/icon-maskable-512.png",
+      "size": 23422,
+      "sha256": "32ae491b44a74ee437d1a11f257215eb6ea8cf8f7e48f49c90a6f8b18ded01c7"
+    },
+    {
+      "path": "public/images/brand/novatech-mark-navy.webp",
+      "size": 9836,
+      "sha256": "0c8ccb0920ff734f50dc2f952e2a8e9b2bd2972492a80453cea94c4055f57b63"
+    },
+    {
+      "path": "public/images/brand/novatech-mark-white.webp",
+      "size": 3556,
+      "sha256": "0114236acef2ba5f6fddd08fb7b88f235fc6e2707d4f5d81762b0dd5073af822"
+    },
+    {
+      "path": "public/images/brand/novatech-wordmark-navy.webp",
+      "size": 13732,
+      "sha256": "9e1aac4a53857caaa4638b4e2ac59ce25b1d762d6cb40f7faa7ee923eb2284d3"
+    },
+    {
+      "path": "public/images/brand/novatech-wordmark-white.webp",
+      "size": 10670,
+      "sha256": "f00ba310b1d877320fc0340a3bd2e8f16499768684f04b23d8b3c707977256ab"
+    },
+    {
+      "path": "public/images/brand-registration-discount/brand-naming.png",
+      "size": 35172,
+      "sha256": "6e0c260f774ca580d96b61344f3f21200f521bc00e3fff69851c5e68eaa760a1"
+    },
+    {
+      "path": "public/images/brand-registration-discount/brand-ownership.png",
+      "size": 15654,
+      "sha256": "f9e8bb75137fc47e7bae6889e064ede730cc77c8ac9215a81ee934a7d6d295b5"
+    },
+    {
+      "path": "public/images/brand-registration-discount/company-registration.png",
+      "size": 13846,
+      "sha256": "e2a589836d422e41d602502b3f1007e794aab62afee5a4b57a9dca94972f3df1"
+    },
+    {
+      "path": "public/images/brand-registration-discount/discount-percent-pattern.jpg",
+      "size": 55431,
+      "sha256": "94586d64a432464d3404882839a31b59c746f3863664c7f6746888a111ef9d25"
+    },
+    {
+      "path": "public/images/brand-registration-discount/trade-license.png",
+      "size": 24661,
+      "sha256": "09b284058833b5762d501ceab3249ccdf9874debc0c64442b794fa7ea8abb71f"
+    },
+    {
+      "path": "public/images/client/12.webp",
+      "size": 17608,
+      "sha256": "f1cfa027bab95c790c8171a8eb9f7ed140a7ae120c64fe19215db14fdcce392f"
+    },
+    {
+      "path": "public/images/client/13.webp",
+      "size": 21508,
+      "sha256": "d161f344aac9d8284b62cc20825387a94faef0bd749319ae442076f1c2a595c7"
+    },
+    {
+      "path": "public/images/client/14.webp",
+      "size": 14042,
+      "sha256": "3875d8ab36084438500927acf90fb9c0a065dff929c63a694869222ff712929c"
+    },
+    {
+      "path": "public/images/client/15.webp",
+      "size": 20650,
+      "sha256": "d3b2ae89c3e01071c3e7d7165b9b849ca10b2b24620d8336bba6405cd563e054"
+    },
+    {
+      "path": "public/images/client/16.webp",
+      "size": 11790,
+      "sha256": "f272527d10fc73335306286f78870008423de665bf4d5042a8e773b5b7a7b479"
+    },
+    {
+      "path": "public/images/client/17.webp",
+      "size": 17272,
+      "sha256": "a751bc59e1c903c4eee88af9e94216203cd2c5bc8269d86ec249edf2bca7fb10"
+    },
+    {
+      "path": "public/images/client/2.webp",
+      "size": 20144,
+      "sha256": "08b42141c636877d9f7213082b05645273043cddb48fe79842a777212c035e4a"
+    },
+    {
+      "path": "public/images/client/200.webp",
+      "size": 10856,
+      "sha256": "1d077059200ad7406bcb77e4c1289c93ed775616e7d9ef3c1c824ad099231512"
+    },
+    {
+      "path": "public/images/client/4.webp",
+      "size": 23056,
+      "sha256": "2316e8553f3c3a8b4f20a0e74a272664decf5d081bc3bb2d20daa3e69f0a6b3f"
+    },
+    {
+      "path": "public/images/client/5.webp",
+      "size": 42642,
+      "sha256": "6ca52e3629676a6a64dd7a566aca1de03612fb8ae488d89abafe170226c99fc5"
+    },
+    {
+      "path": "public/images/client/6.webp",
+      "size": 15774,
+      "sha256": "c3f69f3ee9f29de07e6fc5241d406e662b765a70d305c76e8a7e073df23e837e"
+    },
+    {
+      "path": "public/images/client/77.webp",
+      "size": 22856,
+      "sha256": "1474fee1293b12f911a8838701718628e9a656c295468920b1f6506550bd3de0"
+    },
+    {
+      "path": "public/images/client/9a.webp",
+      "size": 17452,
+      "sha256": "b0c025cf9cfc403814a124972b3a999f920298441ae6e9e5a490f3e46be22fe3"
+    },
+    {
+      "path": "public/images/client/client-18.webp",
+      "size": 8808,
+      "sha256": "2ca02c81e1aee7e3810848b7a7ef3395db345c96bffb636ae52ef9dbf86b82a2"
+    },
+    {
+      "path": "public/images/client/client-19.webp",
+      "size": 30408,
+      "sha256": "43278d57c675bed50257abdecfab14ac4a2b469c4603934fdd9988419c231da2"
+    },
+    {
+      "path": "public/images/client/client-20.webp",
+      "size": 15980,
+      "sha256": "6928f11ae860167ce7da4f95923cbb2e673c8dfa64db0d2e8ee441f30a17a056"
+    },
+    {
+      "path": "public/images/client/client-21.webp",
+      "size": 43672,
+      "sha256": "b518777bd4597430cce82a4313069d2e4641e068273e48b1e464ca7b3ca98b53"
+    },
+    {
+      "path": "public/images/client/client-22.webp",
+      "size": 21124,
+      "sha256": "d95f9a4a4bbf47bf4c8d3023612627a052bd48ec82cccb37fca3413cff4e08e7"
+    },
+    {
+      "path": "public/images/client/client-23.webp",
+      "size": 14028,
+      "sha256": "bcaacf996a29b1c83c6731ddf80f9b6277df294d440408e45a62867becb7a0b5"
+    },
+    {
+      "path": "public/images/client/client-24.webp",
+      "size": 15206,
+      "sha256": "8689e8d71f3b2d4ad55831e6e5c8ba4a50ce26914742090b82760730c0092588"
+    },
+    {
+      "path": "public/images/client/client-25.webp",
+      "size": 12492,
+      "sha256": "578ad98f2606f8ccae02123556477b2e314b25e495e5c491369dddc3184620c2"
+    },
+    {
+      "path": "public/images/contact-reference/18.webp",
+      "size": 272732,
+      "sha256": "5b7ea54d39562f2c05786bc07aa42eba7edc090de9f5b88fb93611b58532d9f3"
+    },
+    {
+      "path": "public/images/contact-reference/3239763752-1.svg",
+      "size": 22037,
+      "sha256": "66279737f1da295bdae86a5c64d63259918cab6f11a04aea6932e850e305caa0"
+    },
+    {
+      "path": "public/images/contact-reference/45555555.svg",
+      "size": 19730,
+      "sha256": "fd83c58d346fa2152f610f9953e05e056f9d0743d0896a97a68cd56fa30e56fb"
+    },
+    {
+      "path": "public/images/contact-reference/Comp-3.mp4",
+      "size": 1797063,
+      "sha256": "7e0d8964fe4f999ab6b14b8f89eb0670f41593b2c742d687f3c4fb92790a6dfa"
+    },
+    {
+      "path": "public/images/contact-reference/Poppins-Light.woff2",
+      "size": 50908,
+      "sha256": "c976ba6a1fbe6e96abde9f19d73ef069f67a079e7778269300fb4dcc36605c0c"
+    },
+    {
+      "path": "public/images/contact-reference/YekanBakh-VF.woff2",
+      "size": 50744,
+      "sha256": "0d771c6e4e69c878fb2d10efb941d6c1cf93a112d10fa7ad6c66f6a34d5289ea"
+    },
+    {
+      "path": "public/images/contact-reference/consultation.webp",
+      "size": 74044,
+      "sha256": "5028f873f278e347cd9d0d8cc64693195fda7cca20304a0d07d15fbd2cd58e5f"
+    },
+    {
+      "path": "public/images/contact-reference/contact-hero-poster.webp",
+      "size": 81554,
+      "sha256": "cef1df1fcaae7fa95c60744982d76a04ff28e2ddbfacd4c9e8f99410e57b18f5"
+    },
+    {
+      "path": "public/images/contact-reference/herat-map.webp",
+      "size": 238418,
+      "sha256": "087818ae725773db652439d7a2de490eaae358ec478ea8814529d77037d8fcc9"
+    },
+    {
+      "path": "public/images/design-landings/box-01.png",
+      "size": 2417,
+      "sha256": "85d5cf6416050a3a8a859da0ad68b6a2adc689f7c69008d4ec3ca935e9642bbc"
+    },
+    {
+      "path": "public/images/design-landings/box-02.png",
+      "size": 2261,
+      "sha256": "619c8d8b8302b1846eb34b051a358a8d47ebc9b1102f6fbffa1facebd32719ec"
+    },
+    {
+      "path": "public/images/design-landings/box-03.png",
+      "size": 2713,
+      "sha256": "cdce2f440765b1926e8a920b3e1d3370555dbaa6f9f912c17741f904fe4833f2"
+    },
+    {
+      "path": "public/images/design-landings/box-04.png",
+      "size": 2404,
+      "sha256": "78cf760706362175c02a27dbaeb64e76a8fa59157332f313c85e9b077dddf41d"
+    },
+    {
+      "path": "public/images/erp/novatech-accounting-poster.webp",
+      "size": 90984,
+      "sha256": "fdc3f9c2b7f5ade5cf395b3855077e48aed0cec7d9a69ea25c54467bd556d064"
+    },
+    {
+      "path": "public/images/erp/novatech-attendance-poster.webp",
+      "size": 81484,
+      "sha256": "3538eba0b3083cd970034c450229d2f4d02bd84340b1a1eb314e8648b2f61f42"
+    },
+    {
+      "path": "public/images/erp/novatech-fuel-station-poster.webp",
+      "size": 101276,
+      "sha256": "6bb04da1af1d4529e19264ef68f7de4524b30abe70513068477f9b08a4b61b7f"
+    },
+    {
+      "path": "public/images/erp/novatech-logistics-poster.webp",
+      "size": 110074,
+      "sha256": "eba56664299b91850688b4e6859f613d434deefcf8d00aa5e080c410bf7ed086"
+    },
+    {
+      "path": "public/images/erp/novatech-oil-gas-poster.webp",
+      "size": 146308,
+      "sha256": "298684aea5354749bf438a23ad5c469f3afcd0cb8e6620a32b08b01b43f5593c"
+    },
+    {
+      "path": "public/images/erp/novatech-restaurant-pos-poster.webp",
+      "size": 108258,
+      "sha256": "ae78f0d5d0e9223c407a39a092235fed375bfbf30764798365b32b629ee1fc53"
+    },
+    {
+      "path": "public/images/erp/novatech-supermarket-poster.webp",
+      "size": 117814,
+      "sha256": "714f14e33dd768c208322a3ab4e4e02844f0b564d6a361d3a2f3c22fc06581d6"
+    },
+    {
+      "path": "public/images/erp/novatech-tailoring-poster.webp",
+      "size": 83630,
+      "sha256": "c2004337d72168dbdf186e78d7e9effc051c8f4018c8f799ff5cdc16e9881cb9"
+    },
+    {
+      "path": "public/images/erp/novatech-travel-agency-poster.webp",
+      "size": 78542,
+      "sha256": "eebdda58f1a1e569b66c4ac11c3d117506f352f61b41df2c41ff56af01d29992"
+    },
+    {
+      "path": "public/images/erp/novatech-warehouse-poster.webp",
+      "size": 148556,
+      "sha256": "b03d87b3a875d220a5e03a7187f25654a6a37feaaa009a72e1c6940123b60b1c"
+    },
+    {
+      "path": "public/images/footer/curve-footer-logos.svg",
+      "size": 309,
+      "sha256": "c569924e914f1a9abac1fc442007c02fefe8037fd43f044af17fc82192943e80"
+    },
+    {
+      "path": "public/images/footer/footer--bottom-wave-desktop.svg",
+      "size": 5889,
+      "sha256": "57ff3b769eeb2829f98a4a43875f6a26c1a9e9767650440910d90e9dec08fb4b"
+    },
+    {
+      "path": "public/images/footer/footer--bottom-wave-mobile.svg",
+      "size": 5710,
+      "sha256": "d376417ab72b0255e810547d57ece269721e9f022a985544c1265ff8bc25d0e4"
+    },
+    {
+      "path": "public/images/footer/footer-icons.ttf",
+      "size": 15872,
+      "sha256": "86e6579eabd5583f862af23d04cea224a2a5771ce910eeb97aed8159afee379f"
+    },
+    {
+      "path": "public/images/footer/footer-wave-desktop.svg",
+      "size": 10218,
+      "sha256": "fedffb718326280c03f9c3551de40ff32dbd6f08d6cc713d10423f31b98209f8"
+    },
+    {
+      "path": "public/images/footer/footer-wave-mobile.svg",
+      "size": 6420,
+      "sha256": "53fc8afe5761f5ab65fc3948d93bdfe694d253486f7b61101dfe41b8f81de2e2"
+    },
+    {
+      "path": "public/images/footer/novatech-logo-horizontal.webp",
+      "size": 39102,
+      "sha256": "7b2a3c7d9e102110707ef72dc7c000b21fefcda412131a57459cc7768d9326ea"
+    },
+    {
+      "path": "public/images/footer/novatech-medallion-v3.svg",
+      "size": 31991,
+      "sha256": "3bc35f92bb40ccca1eee4f64a09539c7c84c9f065543c8a43e78051ef65da816"
+    },
+    {
+      "path": "public/images/footer/wave-geometry.json",
+      "size": 31771,
+      "sha256": "2764e617a6f41cf9f976e6cc27adaad34305b7babe95a36ac9330d7876ca99d6"
+    },
+    {
+      "path": "public/images/home-showcase/accounting-software.webp",
+      "size": 58786,
+      "sha256": "eb3b5bae6fff89aab72189c8be646fcf821cb2326c8688d44452047af4ac0b0b"
+    },
+    {
+      "path": "public/images/home-showcase/attendance-system.webp",
+      "size": 56570,
+      "sha256": "e71d2a9ec4d4c7d34e5ca24b71afb4b74c68968033d4932728e908d3f13f6cea"
+    },
+    {
+      "path": "public/images/home-showcase/fuel-station-management-system.webp",
+      "size": 60152,
+      "sha256": "3182883101fd24f34223a3e9cf97947b447a5f908f0772ad4a295c35c00c392c"
+    },
+    {
+      "path": "public/images/home-showcase/logistics-management-system.webp",
+      "size": 68688,
+      "sha256": "0d6e0af6479e61127d42c55feea4b76a2f0811240f57aa0fb68eba131a8fcdc5"
+    },
+    {
+      "path": "public/images/home-showcase/oil-and-gas-software.webp",
+      "size": 90844,
+      "sha256": "e1018541636c4b5f17b96c254dc05ff5039c1f9ab76ec84438651479df614562"
+    },
+    {
+      "path": "public/images/home-showcase/restaurant-pos.webp",
+      "size": 74714,
+      "sha256": "08491586bbea2f19c4fb926fa76dc946f727356856500482c1f2747c30a9ac9b"
+    },
+    {
+      "path": "public/images/home-showcase/supermarket-management-system.webp",
+      "size": 80344,
+      "sha256": "d9935b871e6e85819bad697253efc71941630109edee6933b3be331fb743c9a2"
+    },
+    {
+      "path": "public/images/home-showcase/tailoring-management-system.webp",
+      "size": 68482,
+      "sha256": "426665f0f528b0694d44325a9b9999365412378582f37ddec2aa54d97c06ac35"
+    },
+    {
+      "path": "public/images/home-showcase/travel-agency-system.webp",
+      "size": 56070,
+      "sha256": "47af88d0122ce0ea4acee606d6e8333e15771dcaeec42f90faa1c47531c3fefb"
+    },
+    {
+      "path": "public/images/home-showcase/warehouse-management-system.webp",
+      "size": 92788,
+      "sha256": "d5df1f3659b445af1787378b48c3200f397044555d3f7d05521313db2528c22f"
+    },
+    {
+      "path": "public/images/logomoon/video-pattern.gif",
+      "size": 940344,
+      "sha256": "2ca365dbd8e31fc54afa7ef5af34eb758a2f3bd1fce876954b329b056f0a3ca4"
+    },
+    {
+      "path": "public/images/mashal/mashal-chart-of-accounts.webp",
+      "size": 46594,
+      "sha256": "893136060a09a0e5b9bf93142418bce088739f6314e66cebbbdfcc47a09ab23c"
+    },
+    {
+      "path": "public/images/mashal/mashal-company-reports.webp",
+      "size": 19002,
+      "sha256": "77bfc4df6c98de4ef704cfdbbde8f1092fbd8f9b8d7f1d08d5010a0a1ba9a5b9"
+    },
+    {
+      "path": "public/images/mashal/mashal-contract-cycle-flow.webp",
+      "size": 73980,
+      "sha256": "3ebba080a031c851859a53c7e52553ec4ec5391d63ad334abc61d28b29104107"
+    },
+    {
+      "path": "public/images/mashal/mashal-contract-management-afghanistan.webp",
+      "size": 28678,
+      "sha256": "c506ca348b703298d1c5babb543a27422bc6efa62048d18bb9506e8d37c979ba"
+    },
+    {
+      "path": "public/images/mashal/mashal-contract-profit-loss-report.webp",
+      "size": 30558,
+      "sha256": "274e6850b19067d5f3fa590679331368b4e0461c663249f9d53c270981157c43"
+    },
+    {
+      "path": "public/images/mashal/mashal-dashboard-overview.webp",
+      "size": 51968,
+      "sha256": "797dd1ea75ee5fa2751d40349eb7485317b91ef1711430b4369d162799b8b133"
+    },
+    {
+      "path": "public/images/mashal/mashal-expense-traceability.webp",
+      "size": 35056,
+      "sha256": "2e8d748c5da2a085b13dd467eef9fc3f894f967c428ac2da9ce1f2a699021cdb"
+    },
+    {
+      "path": "public/images/mashal/mashal-fuel-tank-inventory.webp",
+      "size": 22902,
+      "sha256": "80e5236ac7484f26989844e5d6950317917746efc7b86084545dcbb5d8ad578c"
+    },
+    {
+      "path": "public/images/mashal/mashal-loading-details.webp",
+      "size": 40496,
+      "sha256": "1a5dd955e450c9897128540a8483871625b8dc512aedb03e59a1d228a74ce75b"
+    },
+    {
+      "path": "public/images/mashal/mashal-loading-purchase-management.webp",
+      "size": 29546,
+      "sha256": "7f6cc488b59fb3489c2ace81a3279f82d2d1ef9131b14224d6ecf62546449af0"
+    },
+    {
+      "path": "public/images/mashal/mashal-multi-currency-ledger.webp",
+      "size": 33252,
+      "sha256": "e1d35af2593f21ae6e9d5b4af57abfcbd92be7c3dca75a01a3c7ee0eae81ec2c"
+    },
+    {
+      "path": "public/images/mashal/mashal-oil-gas-erp-dashboard-afghanistan.webp",
+      "size": 22726,
+      "sha256": "4faabf2467735978dee5264446ac8f0dd773351b545cf8c5b20e9a6749217693"
+    },
+    {
+      "path": "public/images/mashal/mashal-partner-balances-settlement.webp",
+      "size": 20062,
+      "sha256": "2486c6a663cfa810eab01bbe76d0bd222bf39118e0aa6b4829247256111a781b"
+    },
+    {
+      "path": "public/images/mashal/mashal-partner-shares.webp",
+      "size": 19734,
+      "sha256": "9bba59673f711a97653d70b26f85f305a40a3277f76302e8f5bf58b3bf6ff2f2"
+    },
+    {
+      "path": "public/images/mashal/mashal-payment-entry.webp",
+      "size": 29776,
+      "sha256": "1b87ed764eabc488259703584483e81d9d920368ffc4b5e3c6de4bb8e1894c3a"
+    },
+    {
+      "path": "public/images/mashal/mashal-petroleum-sales-management.webp",
+      "size": 30222,
+      "sha256": "ad08fc0d2768fa5996159fd6b5425c5725348cbf5a3a16eac6337668315c0df6"
+    },
+    {
+      "path": "public/images/mashal/mashal-reports-center.webp",
+      "size": 36210,
+      "sha256": "c73393cc6cb30702f55cb45b2c027b0ff06908ec6daee31f31eee46b25b3af04"
+    },
+    {
+      "path": "public/images/mashal/mashal-storage-tanks.webp",
+      "size": 66608,
+      "sha256": "0d4bc61a549203bb1894053459f4cbe3d6c391ba0c4bc47844b2b6dd6132b0f4"
+    },
+    {
+      "path": "public/images/mashal/mashal-tanker-logistics-goods-in-transit.webp",
+      "size": 18140,
+      "sha256": "af633c2496850b9cba789cef53e6f41fdb288c0abccc110f47d85e09fdd2a7d2"
+    },
+    {
+      "path": "public/images/mashal/mashal-transport-details.webp",
+      "size": 58908,
+      "sha256": "068d0b4deb3f4c7e2048f5367e5d4ced726271bcf546605b4a0740e4e6830557"
+    },
+    {
+      "path": "public/images/mashal/mashal-transport-shortage.webp",
+      "size": 17050,
+      "sha256": "a02bf8d7cc1b5a11c4892c358848c7f4bb9930b46d8098d7a8cb769e689a07b9"
+    },
+    {
+      "path": "public/images/normal-logo-design/lets-starts-background-lg.jpg",
+      "size": 41754,
+      "sha256": "e9b298e60c0c40a41d23a7348e747e320559859a4802f77825b2a7f2942cba45"
+    },
+    {
+      "path": "public/images/normal-logo-design/services-background-lg.jpg",
+      "size": 21121,
+      "sha256": "c0da62aa6414608b36bb1bccf28f0bfd56d284dda0cabe0208589986f1387b0a"
+    },
+    {
+      "path": "public/images/normal-logo-design/services-icon-1.png",
+      "size": 25889,
+      "sha256": "dd13f9f1c405c1e4e6371a4226d867ac0359047a93e671a2cc2d4183edc51166"
+    },
+    {
+      "path": "public/images/normal-logo-design/services-icon-2.png",
+      "size": 33652,
+      "sha256": "549c98b26d7b5c54d2cc0b4930cb9f6fe4bcb99ef3fce38288d76a5e7c6a2bea"
+    },
+    {
+      "path": "public/images/normal-logo-design/services-icon-3.png",
+      "size": 33246,
+      "sha256": "ddd61bcdf9214e878455456a8e08c38cf197dfe6d33447b00450d096f99aeef0"
+    },
+    {
+      "path": "public/images/normal-logo-design/services-icon-4.png",
+      "size": 36791,
+      "sha256": "6b8c175b7dcc126f3a3190d449874e69a18126c9494248a962d9d550fce5d4d2"
+    },
+    {
+      "path": "public/images/normal-logo-design/services-icon-5.png",
+      "size": 35206,
+      "sha256": "7927d07d82206976ca727ed14680aec6a2ed346632a4ed673f47f22107cf9a65"
+    },
+    {
+      "path": "public/images/portfolio/ariana-card-desktop.webp",
+      "size": 113220,
+      "sha256": "e9a9c6d97eeca8238a54635f4a5a2760170ce41503d6a1ffabdbec1548b10ad0"
+    },
+    {
+      "path": "public/images/portfolio/ariana-card-mobile.webp",
+      "size": 161676,
+      "sha256": "b22d185b4c0d2c28c24576dd4df8ef5452acde6fd585ec96c650e6df226bc3a5"
+    },
+    {
+      "path": "public/images/portfolio/ariana-desktop.jpg",
+      "size": 731771,
+      "sha256": "f2372a3a0eed8a19fca9d15a2476bc9ca242eeb11426d9fc9e078fa4878b7c47"
+    },
+    {
+      "path": "public/images/portfolio/ariana-mobile.jpg",
+      "size": 300998,
+      "sha256": "9543f5af3b4c08c2c4e1f705dd114a3eb2195c81686efe55de3ff84004cf8bdf"
+    },
+    {
+      "path": "public/images/portfolio/lepetit-card-desktop.webp",
+      "size": 101682,
+      "sha256": "e78d0ccd9b438c6ff446b6aa4408e82752f7e061fe03758235a04b123d865cad"
+    },
+    {
+      "path": "public/images/portfolio/lepetit-card-mobile.webp",
+      "size": 92734,
+      "sha256": "68b05b021f2640242efd9ac40bdf68b338ddf93c7a58edca49d33de64695462b"
+    },
+    {
+      "path": "public/images/portfolio/lepetit-desktop.jpg",
+      "size": 613693,
+      "sha256": "63307993224b5f7c73af38fc880f4d252bfa3a91c995ec02b946eee0bf2e7fb6"
+    },
+    {
+      "path": "public/images/portfolio/lepetit-logo.png",
+      "size": 22809,
+      "sha256": "5d8615817d4b5833488e0b8046d48970df7d13cfc998e2d0c6cc9188f586acf5"
+    },
+    {
+      "path": "public/images/portfolio/lepetit-mobile.jpg",
+      "size": 245772,
+      "sha256": "10a97aee6ff27a76da954ed0167620df01ce572ce2c97c6276f6216d95d27fd3"
+    },
+    {
+      "path": "public/images/portfolio/mobddddile.svg",
+      "size": 192711,
+      "sha256": "d011e9e26b937e29c08fd5781279d62b77859d49e921868b91d6cb59d9326592"
+    },
+    {
+      "path": "public/images/portfolio/noor-card-desktop.webp",
+      "size": 110160,
+      "sha256": "7ae664303d2452e97081649b8c96f3c7395fe35313acd40404be2bbcfd6e1bf8"
+    },
+    {
+      "path": "public/images/portfolio/noor-card-mobile.webp",
+      "size": 174896,
+      "sha256": "eb238d74bbe2720965b6c4a0e66b7f5b352f74d409083e526c4c832b22a50b79"
+    },
+    {
+      "path": "public/images/portfolio/noor-desktop.jpg",
+      "size": 644069,
+      "sha256": "90341cb8844967a073f0d024dac03e7cba6d865cbd9248ecb8461a64e8a767e2"
+    },
+    {
+      "path": "public/images/portfolio/noor-logo.png",
+      "size": 85329,
+      "sha256": "78af804cf6bc2f038198fe8fb19be86e954467088f9a698c714a98fb27f27b06"
+    },
+    {
+      "path": "public/images/portfolio/noor-mobile.jpg",
+      "size": 434346,
+      "sha256": "d2ee8ec083363b1b833dbfacab09de0f53ff742517e6fced8eb16a2cb49d1f7b"
+    },
+    {
+      "path": "public/images/portfolio/novatech-accounting-software-poster.webp",
+      "size": 80068,
+      "sha256": "2a7d107faa03440c03e44cdfc688ad2993da4d1c485045f0f475bc3b48fd6c63"
+    },
+    {
+      "path": "public/images/portfolio/novatech-attendance-system.webp",
+      "size": 78518,
+      "sha256": "9b60fd991a918dc84fd4d706f6f0a698f9d4f2d98d1cf700c9e6e3d810925051"
+    },
+    {
+      "path": "public/images/portfolio/novatech-contact-operator.jpg",
+      "size": 49181,
+      "sha256": "f93495f8aef69f5a874b8d79fb386c6035407aa0f4c6905c6f847288cfbc99c9"
+    },
+    {
+      "path": "public/images/portfolio/novatech-custom-software-service.webp",
+      "size": 52754,
+      "sha256": "a779a6a2f62b8d754265f4031a4d3d38809704ab319ea5f948e0d8c1fa2f231a"
+    },
+    {
+      "path": "public/images/portfolio/novatech-financial-exchange-system.png",
+      "size": 208082,
+      "sha256": "a6f441ee58f8dab5c54f18a696e9939b545982bd84ee3594a55a98e88b99e6c9"
+    },
+    {
+      "path": "public/images/portfolio/novatech-logistics-management-system.webp",
+      "size": 80102,
+      "sha256": "f91106c64555eaf4b82d4ac1ffa1522b0a5b472fec7dda404b6cdafca3f6e5b2"
+    },
+    {
+      "path": "public/images/portfolio/novatech-management-dashboard.png",
+      "size": 116602,
+      "sha256": "745d02bdc836e77197b4069e721fc49117dd367bd76f06977eb4a26a2fc2e9a1"
+    },
+    {
+      "path": "public/images/portfolio/novatech-oil-and-gas-management-system.webp",
+      "size": 67490,
+      "sha256": "e0243cb5649cefd14b501febbc673c37be18023662330751d61dacd6cdd1461e"
+    },
+    {
+      "path": "public/images/portfolio/novatech-oil-and-gas-software-poster.webp",
+      "size": 106292,
+      "sha256": "8e72cdf9d4b3e45886c614af22cf97ba26a1ee4dfd06f26cbc07ff4ceb2c14d2"
+    },
+    {
+      "path": "public/images/portfolio/novatech-restaurant-pos-system.webp",
+      "size": 80656,
+      "sha256": "c66989294bce401cca923c87e0cdd5fa29886ed3c178559c1d03995f367c9428"
+    },
+    {
+      "path": "public/images/portfolio/novatech-supermarket-management-system.webp",
+      "size": 78560,
+      "sha256": "d41c10927cec62a1278561b77036fcf53f059834607ebc0bbbb28f2daaf08dea"
+    },
+    {
+      "path": "public/images/portfolio/novatech-tailoring-management-system.webp",
+      "size": 58758,
+      "sha256": "dea1fefbe789ed35687dd0ebda9068bcc6deacdbbd55fd1660d7712414d707a9"
+    },
+    {
+      "path": "public/images/portfolio/novatech-team.webp",
+      "size": 132978,
+      "sha256": "cf0c53d7cbe6e5c9be039bfdde7d4ffc7e2f974623f41d25ccf14c46dfd87851"
+    },
+    {
+      "path": "public/images/portfolio/novatech-travel-agency-system.webp",
+      "size": 72110,
+      "sha256": "9b09eca610234dfbdfb9edb80c7d2038fdefcf13d7ce142a2dd0b1c26f0cf4c1"
+    },
+    {
+      "path": "public/images/portfolio/novatech-warehouse-management-system.webp",
+      "size": 110136,
+      "sha256": "c98f81749be7e30d58806679ada7fbb1ef4caa3ad9c1246b408407092bf8f401"
+    },
+    {
+      "path": "public/images/portfolio/novatech-web-design-service.webp",
+      "size": 53284,
+      "sha256": "f92692ad318ff965aead080c4e29904de175a11e6d7d50681742bf4bb88c242c"
+    },
+    {
+      "path": "public/images/portfolio/right-baloon.webp",
+      "size": 598,
+      "sha256": "4e6993778091ddefb72a702c9399f59d2ac96d5bc3aaaf6abc7e54738ffdf630"
+    },
+    {
+      "path": "public/images/portfolio/site.webp",
+      "size": 197734,
+      "sha256": "ca656af2c082c43075e4ca794cab8228ad010cacbccf74f90c42662324bf4723"
+    },
+    {
+      "path": "public/images/portfolio/tank-til-poster.webp",
+      "size": 91630,
+      "sha256": "11385ee3c85052c18f3b3cf68f976096c7b0f87be48dc64f8e98d12a95556c5c"
+    },
+    {
+      "path": "public/images/portfolio/telionix-desktop-card.webp",
+      "size": 85860,
+      "sha256": "356e0495e78e5764a5d4d19fe2002d0932471721543676173eb7562fe401927a"
+    },
+    {
+      "path": "public/images/portfolio/telionix-desktop-detail.webp",
+      "size": 239516,
+      "sha256": "fe0729409658547a7f8ede966b95c366a9ff04631db6bc9d29fcfc15829d5872"
+    },
+    {
+      "path": "public/images/portfolio/telionix-logo.png",
+      "size": 444433,
+      "sha256": "8f84cdbf7a9ebc037692216712029a2928ba286baba805bc1ac9373e07c47444"
+    },
+    {
+      "path": "public/images/portfolio/telionix-mobile-card.webp",
+      "size": 103470,
+      "sha256": "30f145f8d63ccdaf0ba5b0ef2c0b02cb241e35593197c9a3a9fa90d9f68aec0e"
+    },
+    {
+      "path": "public/images/portfolio/telionix-mobile-detail.webp",
+      "size": 128296,
+      "sha256": "6920aa0687b6d5ff91901de3e865861969a4a7f02f0db711e26ac62115c2e008"
+    },
+    {
+      "path": "public/images/product-reference/benefit-01.jpg",
+      "size": 38644,
+      "sha256": "2713296b0f7bd745192dcad5f024f10c2db8165ebca0dbf091c0210981411924"
+    },
+    {
+      "path": "public/images/product-reference/benefit-02.jpg",
+      "size": 29324,
+      "sha256": "90e7daab5b0a0043cfd90c0ccd708e8a49984736c3e32d207e3f978db866799c"
+    },
+    {
+      "path": "public/images/product-reference/benefit-03.jpg",
+      "size": 27699,
+      "sha256": "ea1285f8d58aebc5334339318b391ffaaed47126e2133b2f68c6b8bf387b9765"
+    },
+    {
+      "path": "public/images/product-reference/benefit-04.jpg",
+      "size": 33440,
+      "sha256": "d187ea45a74a418d45ff7b24801318c43ade3dfd0850272383829ba92f40f148"
+    },
+    {
+      "path": "public/images/product-reference/benefit-05.jpg",
+      "size": 26569,
+      "sha256": "af61517e0fa61bc5fc8699748b8fa228ab90e6d0597bedd60ee8a92d472b0f8f"
+    },
+    {
+      "path": "public/images/product-reference/benefit-06.jpg",
+      "size": 24541,
+      "sha256": "0d4b61b2658871e1f917efcd4d75f0d6a164856667f6485209eb733082a1ad1a"
+    },
+    {
+      "path": "public/images/product-reference/benefit-07.jpg",
+      "size": 57780,
+      "sha256": "136b24d6ac08e0f83d0c6123b4d9487c4e65056f2a71634be80f722b3078ef40"
+    },
+    {
+      "path": "public/images/product-reference/benefit-08.jpg",
+      "size": 22401,
+      "sha256": "ccdd81888e9e9aef7493c2963ecdca8f455b93425034784de2ca74d34590f63d"
+    },
+    {
+      "path": "public/images/services/database-v2.webp",
+      "size": 96978,
+      "sha256": "ea18ef37086d634d5d171b4ec9c59f82ae09c69beff069f0b330331db374dc76"
+    },
+    {
+      "path": "public/images/services/database.webp",
+      "size": 95892,
+      "sha256": "d7d1aa14e5aa1b4d7b5342d1e91c252fe632f92f1e7c312081f5aeb9dfe99a1b"
+    },
+    {
+      "path": "public/images/services/domain-hosting-v2.webp",
+      "size": 114070,
+      "sha256": "6fa44503957475ddc2085b4a85602b1c726b333c2c878ac216487608af440beb"
+    },
+    {
+      "path": "public/images/services/domain-hosting.webp",
+      "size": 111780,
+      "sha256": "8b95129cdc012bd81d665f3e2acc2baed3efbbbcb44de5bbf34bd0c917fc9f14"
+    },
+    {
+      "path": "public/images/services/graphic-design-v2.webp",
+      "size": 107888,
+      "sha256": "17d4857f0dddc78db438a441655a0ca0436ab1a31aab4b99c3a9b415e1e27651"
+    },
+    {
+      "path": "public/images/services/graphic-design.webp",
+      "size": 107132,
+      "sha256": "84159542fc21d02e703fd0f3a5669ed278232b374bfb6d0f54ea7ec7e098df61"
+    },
+    {
+      "path": "public/images/services/software-v2.webp",
+      "size": 83416,
+      "sha256": "600c14eb919c5ccad5e9fe07e47ac004f9c658dd4a7a73ada75226c269171d3d"
+    },
+    {
+      "path": "public/images/services/software.webp",
+      "size": 83384,
+      "sha256": "6be471291db2dea20a3e7ed4518bc8c70acd4c4327d755eb52b65c6ba4c2c019"
+    },
+    {
+      "path": "public/images/services/website-v2.webp",
+      "size": 111086,
+      "sha256": "591500155ca07b33da39796076fb9748bf242fc33934091bde6607f799fbb556"
+    },
+    {
+      "path": "public/images/services/website.webp",
+      "size": 110670,
+      "sha256": "321fd2ba460172f51c798a31c366f559ba9dd056b8f1df9bd9f4758671b7fbc9"
+    },
+    {
+      "path": "public/images/software/makhzan",
+      "size": 71506,
+      "sha256": "049dac2b23fdc61e826dad4405a790e73091d1c274675d38430ca74b6b76da60"
+    },
+    {
+      "path": "public/images/software/novatech-accounting-card.webp",
+      "size": 66410,
+      "sha256": "6eba1d2c80c9589f36caa7a1e18a010fb99ab159db0d6cfc1d1a078321b370ae"
+    },
+    {
+      "path": "public/images/software/novatech-attendance-card.webp",
+      "size": 43488,
+      "sha256": "ec0cbb537c6333f8fc3387c1889a0619c99f2e8307d5129edc0604cf6fa59402"
+    },
+    {
+      "path": "public/images/software/novatech-exchange-remittance-card.webp",
+      "size": 46552,
+      "sha256": "2db00ca6e2287e61a7b099301e60b0a37a394f5a5a646949ab43404a9788aaa1"
+    },
+    {
+      "path": "public/images/software/novatech-fuel-station-card.webp",
+      "size": 49864,
+      "sha256": "7d81bacf23258c2ddd673cd78c585c6b8f7016789ae1d9bf05a94b6cebd695d1"
+    },
+    {
+      "path": "public/images/software/novatech-logistics-card.webp",
+      "size": 48880,
+      "sha256": "05d604b8053f63bf82d9573663b8d7346f0470ffcbc4ceb833473116145ca652"
+    },
+    {
+      "path": "public/images/software/novatech-oil-gas-erp-card.webp",
+      "size": 97704,
+      "sha256": "37a609dc323f78b78d53317638d1aa54446485d6e8b73c58887c607edb4d9f8d"
+    },
+    {
+      "path": "public/images/software/novatech-restaurant-pos-card.webp",
+      "size": 73126,
+      "sha256": "8e65c40bf492c41fcc4f51245f543017f200a5a79e260af9fa0789f40c4dbd36"
+    },
+    {
+      "path": "public/images/software/novatech-retail-card.webp",
+      "size": 60070,
+      "sha256": "8a96e16e8235fd40514f88ae72132045c90f8b17761715b604d0da6dec56c492"
+    },
+    {
+      "path": "public/images/software/novatech-tailoring-card.webp",
+      "size": 163530,
+      "sha256": "30da645cff7086bb6d3ace289ef231b5ba69a2a238ce639a956bfb1fec1c8e00"
+    },
+    {
+      "path": "public/images/software/novatech-travel-agency-card.webp",
+      "size": 55486,
+      "sha256": "cef4293003d78167ef2ef9f45abc1d16d60e39ed77b62e2f7381792c40512c0d"
+    },
+    {
+      "path": "public/images/software/novatech-warehouse-card.webp",
+      "size": 48566,
+      "sha256": "3b1478d92ef5d4a214f0a5eb98c28d8496d170554f46363823ac3af853a2ef58"
+    },
+    {
+      "path": "public/images/software/nuflow-hero.webp",
+      "size": 29700,
+      "sha256": "3bb94acdc26df4cacd9902bd280c95992b40c92a72e2359be52a19ac1e6a07e9"
+    },
+    {
+      "path": "public/images/team/yaser.webp",
+      "size": 38942,
+      "sha256": "ddf914cdc36055032155e9186f82714649cefb3215b29e9b66d5e8d8df621917"
+    },
+    {
+      "path": "public/images/web-design-reference/SOURCE.md",
+      "size": 1538,
+      "sha256": "424fd7ca9539ceb42d41e502a3eef2d64d038ff03bbea4e7508dcd4c823ff963"
+    },
+    {
+      "path": "public/images/web-design-reference/brand-icon.svg",
+      "size": 1920,
+      "sha256": "c65b052facd970e1631f699df49ae3e3007c7a3d0d4e806afb1f02885ae4d378"
+    },
+    {
+      "path": "public/images/web-design-reference/brand.png",
+      "size": 151930,
+      "sha256": "57fb303e35bf1b3ff27f3bf512d7820a065e5e4a50f4bf92ad07f2ff604900b2"
+    },
+    {
+      "path": "public/images/web-design-reference/brand.webp",
+      "size": 4052,
+      "sha256": "3382f58568ec2e65e77f6acea658e81c3ad5cbd9f491ae6d750f8379ab946857"
+    },
+    {
+      "path": "public/images/web-design-reference/ecommerce-banner.webp",
+      "size": 67670,
+      "sha256": "2beab1aa167dded251e81e650a1509c53734cff27ca3e8bcb5571bcbd7a26a77"
+    },
+    {
+      "path": "public/images/web-design-reference/ecommerce.webp",
+      "size": 48236,
+      "sha256": "4903cb716f1028472561352d0162502833e154a6018787bfbb984f1ab0904299"
+    },
+    {
+      "path": "public/images/web-design-reference/hero-title.svg",
+      "size": 37146,
+      "sha256": "4ff3d38e5dcfe30215b0dba2a845a7126281540f501ff147c7fe0ee279a194be"
+    },
+    {
+      "path": "public/images/web-design-reference/hero.webp",
+      "size": 46510,
+      "sha256": "49c70f2cce5c781f6d184ae8ef56932a1cef704c75ae696db3409e38cbf10536"
+    },
+    {
+      "path": "public/images/web-design-reference/language-icon.svg",
+      "size": 995,
+      "sha256": "24c74e1be1336e87e030aa135afaccaf56dc0809d75dc82d3bd947af029072b6"
+    },
+    {
+      "path": "public/images/web-design-reference/language.png",
+      "size": 146495,
+      "sha256": "cc214a09b0f7eb6f797202a0e2322210c60ef3e0e925531dbeeeeca66835407e"
+    },
+    {
+      "path": "public/images/web-design-reference/language.webp",
+      "size": 6392,
+      "sha256": "2946b8e9e16c13410cf25d5dc8efdf4372128c8204a4642380bfd443fd2488fd"
+    },
+    {
+      "path": "public/images/web-design-reference/notification-icon.svg",
+      "size": 1140,
+      "sha256": "608de0d154e3be1de809b1fa89e43a3679605409ee1e32e94865f2f77c7d7626"
+    },
+    {
+      "path": "public/images/web-design-reference/notification.png",
+      "size": 166687,
+      "sha256": "a1ecd09f65fa435424bb7f16138b18b37b2c6e769717919f4a33cf999a35f0a7"
+    },
+    {
+      "path": "public/images/web-design-reference/notification.webp",
+      "size": 6218,
+      "sha256": "fdd21f9313d3149ea8837170e2bbf6a5e66f7c3e05df626f2c174b27d5057e71"
+    },
+    {
+      "path": "public/images/web-design-reference/performance-icon.svg",
+      "size": 714,
+      "sha256": "8251520dcf9a961733fe23408929908423c9b7e699320579f992bee464a3abb5"
+    },
+    {
+      "path": "public/images/web-design-reference/performance.png",
+      "size": 108283,
+      "sha256": "67c02f15262605bed43db3833e7414fd13cd24481ac9f35ea4d83464cce52bc4"
+    },
+    {
+      "path": "public/images/web-design-reference/performance.webp",
+      "size": 5362,
+      "sha256": "503e996f56a2409c357f6499567ee9f39769b1591b891d89f0aefb5a0ee5c58e"
+    },
+    {
+      "path": "public/images/web-design-reference/redesign-title.svg",
+      "size": 44097,
+      "sha256": "79271afae6c9f92e26c3b598f5411a4d86df7278395a5f925610d36cf91765a9"
+    },
+    {
+      "path": "public/images/web-design-reference/redesign.webp",
+      "size": 54760,
+      "sha256": "87da617654e27479e1ee6469d7b17722428ba594572c637442b8d41c622c42f1"
+    },
+    {
+      "path": "public/images/web-design-reference/seo-banner.webp",
+      "size": 58780,
+      "sha256": "f855ce13814b4e52ca65b8b106696eba29c89701b09f6f4bce16636c5cd53c42"
+    },
+    {
+      "path": "public/images/web-design-reference/seo.webp",
+      "size": 41174,
+      "sha256": "76b9dab2c5e76f58a8cb4fbde59068bc3f2a2180bee909a36feafb67e1f4a538"
+    },
+    {
+      "path": "public/media/mockup-hero-poster.webp",
+      "size": 82508,
+      "sha256": "f19f546c5589c92e2be365782e5d1e2f7ac2b1917de509af2eb0b5fd004d6ab3"
+    },
+    {
+      "path": "public/media/mockup-hero.mp4",
+      "size": 1239410,
+      "sha256": "ea4322cdf9a0631219e735d7a29ac5b9ba739d48ff61adafc4599580ebcb2682"
+    },
+    {
+      "path": "public/media/mockup-hero.webm",
+      "size": 1096916,
+      "sha256": "ae45046415a92cef7576cf3fba309aea20fb14fc7123c5425d5aa3b32784d887"
+    },
+    {
+      "path": "public/media/new-reference-home-poster.webp",
+      "size": 182400,
+      "sha256": "86b036b5a951b677bf16a68758309dad2dc3ae3183c880f9f1b03ea28f49ef87"
+    },
+    {
+      "path": "public/media/new-reference-home.mp4",
+      "size": 4345723,
+      "sha256": "8fcb4a3f4651dd06f27876d33b612932afefeae32794ea013d008ecd3d186c14"
+    },
+    {
+      "path": "public/media/novatech-about-story-h264.mp4",
+      "size": 1008987,
+      "sha256": "d5d8f6e6c8a0e06076f0cf18309e5509adf3a2a2ac681f08ddbb84cdd980c59e"
+    },
+    {
+      "path": "public/media/novatech-hero-motion-poster.webp",
+      "size": 38718,
+      "sha256": "c74db003514bdf7cce988f162a722193e0663671f7651b04988d37ee6bdb8d7b"
+    },
+    {
+      "path": "public/media/novatech-hero-motion.webm",
+      "size": 273404,
+      "sha256": "0c659174a46f07e9dacb97acbeeceb9ee6e9a18e9a613218ccd3845774197bd6"
+    },
+    {
+      "path": "public/media/novatech-office-hero.webp",
+      "size": 117702,
+      "sha256": "7b43f7cdb1038c7cc9f691297f56c244b39aad6f8c18792de33bfe2ad9217b3e"
+    },
+    {
+      "path": "public/media/novatech-portfolio-showreel-poster.png",
+      "size": 188716,
+      "sha256": "a561e44d346143d60d141c7ce2b6920f7bcca7786ed8d5348e0a0fcef04ba642"
+    },
+    {
+      "path": "public/media/novatech-portfolio-showreel-poster.webp",
+      "size": 25500,
+      "sha256": "d3f195f7ebbd208a8238214aa8ddfca713fbcb9b3f2e6fee5f5fa8a5032bf5f5"
+    },
+    {
+      "path": "public/media/novatech-portfolio-showreel.mp4",
+      "size": 1543649,
+      "sha256": "f2b3cf5a02988f5929076fdb6f7d8fe9ed37c68ecb9d0ff43a4ebec863a9071d"
+    },
+    {
+      "path": "public/media/portfolio-imac-poster.webp",
+      "size": 30746,
+      "sha256": "503d728e169531f10e4a19451e200e968de87b455002d3b36ed64bc2ddbe052a"
+    },
+    {
+      "path": "public/media/portfolio-imac.mp4",
+      "size": 844054,
+      "sha256": "f89c732c761c733a7085b2fcb62a664f44d0aa861f3f7c30aabeb83d9f131448"
+    },
+    {
+      "path": "public/media/portfolio-imac.webm",
+      "size": 867181,
+      "sha256": "78d7776946c48e3564c8659e7ed061e67eec8d7bb41700ef684f43a3803a4355"
+    },
+    {
+      "path": "scripts/.purged-selectors.json",
+      "size": 21232,
+      "sha256": "202b384e86ea8b98b462ab10fe044e120811e3577a269b2ac7958c019a812080"
+    },
+    {
+      "path": "scripts/README.md",
+      "size": 471,
+      "sha256": "8783d6f19513b9df588a309c8ac18527e5c95fe7af670739c84986ca31e2fa5c"
+    },
+    {
+      "path": "scripts/ambient-motion-qa.cjs",
+      "size": 1938,
+      "sha256": "00ceffe6476d6029ade20e4f7b04b1ddc0d2ed65056de4d6414fc869831f542c"
+    },
+    {
+      "path": "scripts/audit-purged-css.mjs",
+      "size": 3505,
+      "sha256": "735660ba442c8778bb81ec93f5485ad21fe29a4fe6adfb79b2c02d12467809ab"
+    },
+    {
+      "path": "scripts/baran-interaction-audit.mjs",
+      "size": 6267,
+      "sha256": "739bf7feec1c5b0fcb39d747ae941c5d2c2bbdc113baeb7841ffab3b7eb56c1f"
+    },
+    {
+      "path": "scripts/build-benefit-art.mjs",
+      "size": 31396,
+      "sha256": "c431ccf382c8eb13db1178594b2626aef709caec6f9d81733e20e16fa5587161"
+    },
+    {
+      "path": "scripts/capture-portfolio-screenshots.mjs",
+      "size": 4222,
+      "sha256": "7930463abf90ffe23046a80b26328f1521bc3f7619550c5784743192c5fe65e7"
+    },
+    {
+      "path": "scripts/check-rendered-images.cjs",
+      "size": 1465,
+      "sha256": "91d1c273701b4709843c84c519e4aea0ead65f0d3b23bec4d5e22902fdc1121a"
+    },
+    {
+      "path": "scripts/console-qa.cjs",
+      "size": 1051,
+      "sha256": "af53a00af1e7cd8c68d621448a3f58904ec7c6ddc848e0e379df4df6089b41fe"
+    },
+    {
+      "path": "scripts/contact-api-qa.cjs",
+      "size": 1183,
+      "sha256": "a8ca453739662f919fa64ca824728331f0eea48c796911f325f134771346ee2f"
+    },
+    {
+      "path": "scripts/content-preservation-check.mjs",
+      "size": 2241,
+      "sha256": "cc5e3e6399f855cc608f205aaac2b401fcc64e9f8ec2673b081e61da82730ee3"
+    },
+    {
+      "path": "scripts/deploy-novatech.py",
+      "size": 6017,
+      "sha256": "570b6d3600a67c29f059cd5a8fd0d44906c37da6a6ac1df6dae5b6c37162d7d6"
+    },
+    {
+      "path": "scripts/design-reference-audit.mjs",
+      "size": 7559,
+      "sha256": "b20ebd6d00050a153be2aab36ab63053441aac19820711b6975d143780de5922"
+    },
+    {
+      "path": "scripts/gsc-report.mjs",
+      "size": 11038,
+      "sha256": "4bd400c6c367b41650a42ab0d6c1cbe6510c7d7a0009f1903b846e0cc2c36852"
+    },
+    {
+      "path": "scripts/jsonld-check.mjs",
+      "size": 5686,
+      "sha256": "8f6d629fdd4036a74f189a548ad5a332682099e4551d6f2576903813012a9c52"
+    },
+    {
+      "path": "scripts/link-preservation-check.mjs",
+      "size": 2056,
+      "sha256": "aca9ad15c2d0bc5437bb8593cdf1875271c7a74bba8f42fe4022067b0c65f112"
+    },
+    {
+      "path": "scripts/mashal-interaction-qa.mjs",
+      "size": 3946,
+      "sha256": "a3e6082dcb509f2eef7a07dd0fa98ecf8a21d5b71efd3ae8e55c5d6f1d0fc4cb"
+    },
+    {
+      "path": "scripts/mashal-pages-qa.mjs",
+      "size": 3017,
+      "sha256": "5912120b8c3e11666aa52e5f84c1afd182f7cb39678cae207e01734de2d397af"
+    },
+    {
+      "path": "scripts/mashal-visual-qa.mjs",
+      "size": 4312,
+      "sha256": "cc9af8df7ee763ecf240966dde71aa18acdccd97eed42ef4259c972a50a6698a"
+    },
+    {
+      "path": "scripts/media-audit.cjs",
+      "size": 2552,
+      "sha256": "44e7d6b2e5b31de28ffbad5eda183f27edc88fde07b507e58bf589587b912ba9"
+    },
+    {
+      "path": "scripts/missing-assets-scan.mjs",
+      "size": 1310,
+      "sha256": "61c136bb4493616adda5c63d8701484e8e4c1ec05905df29a7ba1fc99d3d2cd8"
+    },
+    {
+      "path": "scripts/novatech_http.py",
+      "size": 989,
+      "sha256": "3068fd980eb530cf8343c89328d51b4273afb9330bb7e30f2bbede040f0799bf"
+    },
+    {
+      "path": "scripts/optimize-domain-cache.py",
+      "size": 2318,
+      "sha256": "3b1fd789122b8b338c1eabd566e80cca13a337e34389c6e6794137cea72e42b2"
+    },
+    {
+      "path": "scripts/page-weight.mjs",
+      "size": 3659,
+      "sha256": "2e6e1a67c351553f0337d584ada8faf5b4fc7b1a2f3b7d56247b516c061886e5"
+    },
+    {
+      "path": "scripts/performance-audit.sh",
+      "size": 1066,
+      "sha256": "cac8c62d6c65ca1a248b268026b9116c0e96dbd1befd167a0236610bb12c9339"
+    },
+    {
+      "path": "scripts/performance-home-final.sh",
+      "size": 701,
+      "sha256": "6aec6e3c4469fac19f71bc9dba09a7f23877a9f51218070d518cb0e42619d53b"
+    },
+    {
+      "path": "scripts/portfolio-qa.cjs",
+      "size": 1432,
+      "sha256": "652c7d3c0f6f601dca45032cddeba3f72066bf97b6026530269550df74398c1d"
+    },
+    {
+      "path": "scripts/purge-legacy-css.mjs",
+      "size": 7891,
+      "sha256": "2be0e79289964d010c0eb285de377a5548c3d7cbc3a13c98d935a4176689dc1f"
+    },
+    {
+      "path": "scripts/recheck-links.cjs",
+      "size": 627,
+      "sha256": "a814602231ab4f7e2f0d2b640d35948ee17eaecc585694508ef60f6e9e675871"
+    },
+    {
+      "path": "scripts/round2-qa.cjs",
+      "size": 6348,
+      "sha256": "b36a29f800bdd7733f7e3e1abe0471707275494afac7b702bc22c6c0709ff167"
+    },
+    {
+      "path": "scripts/seo-audit.mjs",
+      "size": 8368,
+      "sha256": "cecef3c549e929b5cc331005bdfcd4745309e3ac17ce9a559501e430d7d31413"
+    },
+    {
+      "path": "scripts/seo-page-inventory.mjs",
+      "size": 5099,
+      "sha256": "6360945bb5c366044e375a8b65b8edf28b73ac0de53e3758b9573be0fe93caed"
+    },
+    {
+      "path": "scripts/site-interactions.cjs",
+      "size": 6487,
+      "sha256": "c1b36841034a75394d62511cb1650b954241d9cecf54ed46a35275a931da9889"
+    },
+    {
+      "path": "scripts/site-regression.cjs",
+      "size": 4899,
+      "sha256": "e8aba91f55984eb2ff80cd9287de3020a1d47e68a18dcbde026a33a519ec412b"
+    },
+    {
+      "path": "scripts/mockup-video/imac-portfolio.py",
+      "size": 4291,
+      "sha256": "e6a26f648e9bc72f4629b488b651799001aabb79fff6d359787df994b0455b66"
+    },
+    {
+      "path": "scripts/mockup-video/render.cjs",
+      "size": 2327,
+      "sha256": "8ec2d5daef7f75969e7d9dd950ebd4b8e54b87cd2759955c1482ff8d9c653964"
+    },
+    {
+      "path": "scripts/mockup-video/scene.html",
+      "size": 12004,
+      "sha256": "f009d50893ef44e8dc5c4cf95e2e74b6b58bd286a2b23ca449991a684c1b2fb4"
+    },
+    {
+      "path": "scripts/mockup-video/surface-studio-wip/README.md",
+      "size": 1115,
+      "sha256": "01d28cb5f5b818c7af2621791d054bb529ce66560768d0cdef7f8582aa5b3723"
+    },
+    {
+      "path": "scripts/mockup-video/surface-studio-wip/best2.json",
+      "size": 327,
+      "sha256": "f35af23c9ad93f1925c016e826590e80e263d281708f888ce92c6cfee57e0152"
+    },
+    {
+      "path": "scripts/mockup-video/surface-studio-wip/opt4.cjs",
+      "size": 1785,
+      "sha256": "36b19580f59c49cb549649519d00bd8de4e1867048e9a11b2208e0877d2de7de"
+    },
+    {
+      "path": "scripts/mockup-video/surface-studio-wip/pnp.json",
+      "size": 5298,
+      "sha256": "4b996f88c8a03457a3788acf38cc70ecadb975889b6c74c71b7b92879e9077bd"
+    },
+    {
+      "path": "scripts/mockup-video/surface-studio-wip/pnp.py",
+      "size": 807,
+      "sha256": "0036124dd1c1b151d3e4ec4e8d5a8efcfec2d0ee5fc0b472156c9610d449966f"
+    },
+    {
+      "path": "scripts/mockup-video/surface-studio-wip/ref_base.json",
+      "size": 288750,
+      "sha256": "6666977b24936515c1d4bc7f9a00ade7b4ddd754ba82a33c9960531a1af9fb5c"
+    },
+    {
+      "path": "scripts/mockup-video/surface-studio-wip/ref_dial.json",
+      "size": 288750,
+      "sha256": "9a1f2c7cd7844e1c577c7093c781fa569230ce58e92d067bfb216462e701f14d"
+    },
+    {
+      "path": "scripts/mockup-video/surface-studio-wip/ref_kb.json",
+      "size": 288750,
+      "sha256": "c410fda1c26d05fd3893eb262c39e701abe5a8ee72b4551b3da36d193a064df6"
+    },
+    {
+      "path": "scripts/mockup-video/surface-studio-wip/ref_pen.json",
+      "size": 288750,
+      "sha256": "6b71a83c9ccfa690f42a9262f8035d34a2a13b8a8f15c60ea92580f8b80d5b7a"
+    },
+    {
+      "path": "scripts/mockup-video/surface-studio-wip/rend.cjs",
+      "size": 1030,
+      "sha256": "d9cf2ad392b7d4699bd9d501c9505372419a82dc8d8ca39c3825118e65bb8f1c"
+    },
+    {
+      "path": "scripts/mockup-video/surface-studio-wip/scene.html",
+      "size": 11830,
+      "sha256": "8ccd92d0005e5efcd3ec870daa79e46ef85261a8029480c82753ec103eb5cb0e"
+    },
+    {
+      "path": "scripts/mockup-video/surface-studio-wip/reel/reelframes.cjs",
+      "size": 703,
+      "sha256": "2187e215bf12f009e8a0a2bb8c6c6c230ef18cf90e4fe3bd9076f742b7ee7675"
+    },
+    {
+      "path": "scripts/mockup-video/surface-studio-wip/reel/showreel.html",
+      "size": 26485,
+      "sha256": "9cb3ca612cb0ab9fea5939011effd0cba611ea8a393977dccde73131b6c21980"
+    },
+    {
+      "path": "tests/mashal-seo.test.mjs",
+      "size": 8851,
+      "sha256": "62967827072882d044963b7b04ee6bc5d04a23ceb4e5f4309af4e2669f90c322"
+    },
+    {
+      "path": "tests/phase3-seo.test.mjs",
+      "size": 10250,
+      "sha256": "ebc69530f765eafc883dc9c6f2770060f6de57ce96f357b827c177003ad763e4"
+    },
+    {
+      "path": "tests/product-demo.test.mjs",
+      "size": 2548,
+      "sha256": "b6bd6365aa1d9cc6a47de72197ea4098b7d74132c2d60dbd55ff1494607f6ab0"
+    },
+    {
+      "path": "tests/fixtures/gsc-queries.csv",
+      "size": 338,
+      "sha256": "fafed85a31de67e0b2be463c650246f8e258e46d48ee190403a53cf4520934da"
+    },
+    {
+      "path": "tests/fixtures/gsc-query-page.csv",
+      "size": 603,
+      "sha256": "0d1a5f99cebd3594af14ff4ea355c356042ec6e140c07e7790e3f9f73c379ad3"
+    },
+    {
+      "path": "types/react-dom.d.ts",
+      "size": 226,
+      "sha256": "e2835bd4310740983623279587623e87e0517abc0da71e2b378b34e3f19fceed"
+    }
+  ]
+}
